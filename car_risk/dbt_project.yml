@@ -1,0 +1,5 @@
+name: car_risk
+version: "1.0"
+profile: car_risk
+model-paths: ["models"]
+seed-paths: ["seeds"]

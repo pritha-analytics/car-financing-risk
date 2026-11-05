@@ -1,0 +1,3301 @@
+country,year,vehicle_type,fuel_class,fuel_raw,brand,registrations,source_file
+FI,2022,Personbil,total,Total,Alfa Romeo,37,real.xlsx
+FI,2023,Personbil,total,Total,Alfa Romeo,48,real.xlsx
+FI,2024,Personbil,total,Total,Alfa Romeo,61,real.xlsx
+FI,2025,Personbil,total,Total,Alfa Romeo,72,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Alfa Romeo,33,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Alfa Romeo,37,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Alfa Romeo,39,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Alfa Romeo,27,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Alfa Romeo,4,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Alfa Romeo,1,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Alfa Romeo,4,real.xlsx
+FI,2025,Personbil,bev,Electricity,Alfa Romeo,21,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alfa Romeo,11,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alfa Romeo,17,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alfa Romeo,24,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Alfa Romeo,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Alfa Romeo,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Alfa Romeo,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Alfa Romeo,0,real.xlsx
+FI,2022,Personbil,total,Total,Alpine,1,real.xlsx
+FI,2023,Personbil,total,Total,Alpine,0,real.xlsx
+FI,2024,Personbil,total,Total,Alpine,0,real.xlsx
+FI,2025,Personbil,total,Total,Alpine,2,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Alpine,1,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Alpine,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Alpine,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Alpine,2,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Alpine,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Alpine,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Alpine,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Alpine,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Alpine,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Alpine,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Alpine,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Alpine,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Alpine,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Alpine,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Alpine,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Alpine,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Alpine,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Alpine,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Alpine,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Alpine,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Alpine,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Alpine,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Alpine,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Alpine,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Alpine,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Alpine,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Alpine,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Alpine,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Alpine,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Alpine,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Alpine,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Alpine,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Alpine,0,real.xlsx
+FI,2022,Personbil,total,Total,Audi,2732,real.xlsx
+FI,2023,Personbil,total,Total,Audi,3537,real.xlsx
+FI,2024,Personbil,total,Total,Audi,2561,real.xlsx
+FI,2025,Personbil,total,Total,Audi,3050,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Audi,1121,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Audi,802,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Audi,509,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Audi,554,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Audi,340,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Audi,202,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Audi,73,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Audi,22,real.xlsx
+FI,2022,Personbil,bev,Electricity,Audi,687,real.xlsx
+FI,2023,Personbil,bev,Electricity,Audi,1716,real.xlsx
+FI,2024,Personbil,bev,Electricity,Audi,1389,real.xlsx
+FI,2025,Personbil,bev,Electricity,Audi,1827,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Audi,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Audi,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Audi,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Audi,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Audi,27,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Audi,13,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Audi,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Audi,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Audi,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Audi,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Audi,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Audi,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Audi,557,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Audi,804,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Audi,590,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Audi,647,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Audi,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Audi,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Audi,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Audi,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Audi,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Audi,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Audi,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Audi,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Audi,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Audi,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Audi,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Audi,0,real.xlsx
+FI,2022,Personbil,total,Total,Bentley,15,real.xlsx
+FI,2023,Personbil,total,Total,Bentley,5,real.xlsx
+FI,2024,Personbil,total,Total,Bentley,7,real.xlsx
+FI,2025,Personbil,total,Total,Bentley,18,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Bentley,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Bentley,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Bentley,2,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Bentley,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Bentley,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Bentley,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Bentley,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Bentley,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Bentley,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Bentley,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Bentley,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Bentley,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Bentley,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Bentley,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Bentley,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Bentley,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Bentley,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Bentley,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Bentley,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Bentley,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Bentley,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Bentley,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Bentley,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Bentley,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Bentley,15,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Bentley,5,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Bentley,5,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Bentley,18,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Bentley,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Bentley,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Bentley,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Bentley,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Bentley,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Bentley,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Bentley,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Bentley,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Bentley,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Bentley,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Bentley,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Bentley,0,real.xlsx
+FI,2022,Personbil,total,Total,BMW,4894,real.xlsx
+FI,2023,Personbil,total,Total,BMW,4974,real.xlsx
+FI,2024,Personbil,total,Total,BMW,3506,real.xlsx
+FI,2025,Personbil,total,Total,BMW,3519,real.xlsx
+FI,2022,Personbil,petrol,Petrol,BMW,423,real.xlsx
+FI,2023,Personbil,petrol,Petrol,BMW,193,real.xlsx
+FI,2024,Personbil,petrol,Petrol,BMW,85,real.xlsx
+FI,2025,Personbil,petrol,Petrol,BMW,161,real.xlsx
+FI,2022,Personbil,diesel,Diesel,BMW,465,real.xlsx
+FI,2023,Personbil,diesel,Diesel,BMW,129,real.xlsx
+FI,2024,Personbil,diesel,Diesel,BMW,101,real.xlsx
+FI,2025,Personbil,diesel,Diesel,BMW,30,real.xlsx
+FI,2022,Personbil,bev,Electricity,BMW,986,real.xlsx
+FI,2023,Personbil,bev,Electricity,BMW,2196,real.xlsx
+FI,2024,Personbil,bev,Electricity,BMW,1356,real.xlsx
+FI,2025,Personbil,bev,Electricity,BMW,1645,real.xlsx
+FI,2022,Personbil,other,Hydrogen,BMW,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,BMW,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,BMW,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,BMW,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),BMW,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),BMW,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),BMW,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),BMW,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,BMW,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,BMW,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,BMW,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,BMW,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW,3020,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW,2456,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW,1964,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW,1683,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,BMW,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,BMW,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,BMW,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,BMW,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,BMW,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,BMW,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,BMW,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,BMW,0,real.xlsx
+FI,2022,Personbil,total,Total,BMW I,17,real.xlsx
+FI,2023,Personbil,total,Total,BMW I,0,real.xlsx
+FI,2024,Personbil,total,Total,BMW I,0,real.xlsx
+FI,2025,Personbil,total,Total,BMW I,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,BMW I,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,BMW I,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,BMW I,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,BMW I,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,BMW I,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,BMW I,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,BMW I,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,BMW I,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,BMW I,17,real.xlsx
+FI,2023,Personbil,bev,Electricity,BMW I,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,BMW I,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,BMW I,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,BMW I,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,BMW I,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,BMW I,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,BMW I,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),BMW I,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),BMW I,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),BMW I,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),BMW I,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,BMW I,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,BMW I,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,BMW I,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,BMW I,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,BMW I,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,BMW I,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,BMW I,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,BMW I,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),BMW I,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,BMW I,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,BMW I,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,BMW I,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,BMW I,0,real.xlsx
+FI,2022,Personbil,total,Total,BYD,0,real.xlsx
+FI,2023,Personbil,total,Total,BYD,129,real.xlsx
+FI,2024,Personbil,total,Total,BYD,555,real.xlsx
+FI,2025,Personbil,total,Total,BYD,706,real.xlsx
+FI,2022,Personbil,petrol,Petrol,BYD,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,BYD,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,BYD,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,BYD,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,BYD,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,BYD,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,BYD,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,BYD,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,BYD,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,BYD,129,real.xlsx
+FI,2024,Personbil,bev,Electricity,BYD,539,real.xlsx
+FI,2025,Personbil,bev,Electricity,BYD,598,real.xlsx
+FI,2022,Personbil,other,Hydrogen,BYD,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,BYD,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,BYD,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,BYD,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),BYD,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),BYD,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),BYD,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),BYD,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,BYD,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,BYD,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,BYD,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,BYD,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),BYD,16,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),BYD,108,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,BYD,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,BYD,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,BYD,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,BYD,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),BYD,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,BYD,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,BYD,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,BYD,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,BYD,0,real.xlsx
+FI,2022,Personbil,total,Total,Cadillac,3,real.xlsx
+FI,2023,Personbil,total,Total,Cadillac,1,real.xlsx
+FI,2024,Personbil,total,Total,Cadillac,1,real.xlsx
+FI,2025,Personbil,total,Total,Cadillac,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Cadillac,3,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Cadillac,1,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Cadillac,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Cadillac,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Cadillac,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Cadillac,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Cadillac,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Cadillac,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Cadillac,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Cadillac,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Cadillac,1,real.xlsx
+FI,2025,Personbil,bev,Electricity,Cadillac,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Cadillac,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Cadillac,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Cadillac,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Cadillac,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Cadillac,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Cadillac,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Cadillac,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Cadillac,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Cadillac,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Cadillac,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Cadillac,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Cadillac,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Cadillac,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Cadillac,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Cadillac,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Cadillac,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cadillac,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Cadillac,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Cadillac,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Cadillac,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Cadillac,0,real.xlsx
+FI,2022,Personbil,total,Total,Chevrolet,0,real.xlsx
+FI,2023,Personbil,total,Total,Chevrolet,2,real.xlsx
+FI,2024,Personbil,total,Total,Chevrolet,0,real.xlsx
+FI,2025,Personbil,total,Total,Chevrolet,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Chevrolet,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Chevrolet,2,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Chevrolet,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Chevrolet,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Chevrolet,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Chevrolet,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Chevrolet,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Chevrolet,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Chevrolet,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Chevrolet,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Chevrolet,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Chevrolet,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Chevrolet,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Chevrolet,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Chevrolet,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Chevrolet,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Chevrolet,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Chevrolet,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Chevrolet,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Chevrolet,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Chevrolet,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Chevrolet,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Chevrolet,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Chevrolet,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Chevrolet,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Chevrolet,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Chevrolet,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Chevrolet,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chevrolet,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Chevrolet,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Chevrolet,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Chevrolet,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Chevrolet,0,real.xlsx
+FI,2022,Personbil,total,Total,Chrysler,0,real.xlsx
+FI,2023,Personbil,total,Total,Chrysler,0,real.xlsx
+FI,2024,Personbil,total,Total,Chrysler,0,real.xlsx
+FI,2025,Personbil,total,Total,Chrysler,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Chrysler,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Chrysler,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Chrysler,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Chrysler,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Chrysler,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Chrysler,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Chrysler,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Chrysler,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Chrysler,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Chrysler,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Chrysler,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Chrysler,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Chrysler,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Chrysler,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Chrysler,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Chrysler,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Chrysler,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Chrysler,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Chrysler,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Chrysler,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Chrysler,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Chrysler,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Chrysler,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Chrysler,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Chrysler,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Chrysler,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Chrysler,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Chrysler,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Chrysler,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Chrysler,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Chrysler,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Chrysler,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Chrysler,0,real.xlsx
+FI,2022,Personbil,total,Total,Citroen,1591,real.xlsx
+FI,2023,Personbil,total,Total,Citroen,1241,real.xlsx
+FI,2024,Personbil,total,Total,Citroen,501,real.xlsx
+FI,2025,Personbil,total,Total,Citroen,660,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Citroen,1142,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Citroen,666,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Citroen,430,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Citroen,393,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Citroen,29,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Citroen,3,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Citroen,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Citroen,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Citroen,123,real.xlsx
+FI,2023,Personbil,bev,Electricity,Citroen,366,real.xlsx
+FI,2024,Personbil,bev,Electricity,Citroen,53,real.xlsx
+FI,2025,Personbil,bev,Electricity,Citroen,251,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Citroen,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Citroen,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Citroen,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Citroen,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Citroen,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Citroen,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Citroen,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Citroen,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Citroen,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Citroen,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Citroen,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Citroen,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Citroen,297,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Citroen,206,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Citroen,18,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Citroen,16,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Citroen,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Citroen,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Citroen,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Citroen,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Citroen,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Citroen,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Citroen,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Citroen,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Citroen,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Citroen,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Citroen,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Citroen,0,real.xlsx
+FI,2022,Personbil,total,Total,Concorde,0,real.xlsx
+FI,2023,Personbil,total,Total,Concorde,0,real.xlsx
+FI,2024,Personbil,total,Total,Concorde,0,real.xlsx
+FI,2025,Personbil,total,Total,Concorde,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Concorde,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Concorde,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Concorde,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Concorde,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Concorde,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Concorde,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Concorde,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Concorde,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Concorde,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Concorde,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Concorde,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Concorde,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Concorde,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Concorde,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Concorde,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Concorde,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Concorde,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Concorde,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Concorde,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Concorde,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Concorde,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Concorde,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Concorde,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Concorde,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Concorde,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Concorde,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Concorde,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Concorde,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Concorde,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Concorde,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Concorde,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Concorde,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Concorde,0,real.xlsx
+FI,2022,Personbil,total,Total,Cupra,438,real.xlsx
+FI,2023,Personbil,total,Total,Cupra,584,real.xlsx
+FI,2024,Personbil,total,Total,Cupra,402,real.xlsx
+FI,2025,Personbil,total,Total,Cupra,495,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Cupra,172,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Cupra,58,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Cupra,68,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Cupra,99,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Cupra,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Cupra,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Cupra,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Cupra,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Cupra,215,real.xlsx
+FI,2023,Personbil,bev,Electricity,Cupra,300,real.xlsx
+FI,2024,Personbil,bev,Electricity,Cupra,215,real.xlsx
+FI,2025,Personbil,bev,Electricity,Cupra,311,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Cupra,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Cupra,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Cupra,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Cupra,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Cupra,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Cupra,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Cupra,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Cupra,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Cupra,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Cupra,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Cupra,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Cupra,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cupra,51,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cupra,226,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cupra,119,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Cupra,85,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Cupra,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Cupra,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Cupra,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Cupra,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cupra,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cupra,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cupra,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Cupra,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Cupra,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Cupra,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Cupra,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Cupra,0,real.xlsx
+FI,2022,Personbil,total,Total,Dacia,1236,real.xlsx
+FI,2023,Personbil,total,Total,Dacia,797,real.xlsx
+FI,2024,Personbil,total,Total,Dacia,518,real.xlsx
+FI,2025,Personbil,total,Total,Dacia,856,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Dacia,1138,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Dacia,740,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Dacia,500,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Dacia,856,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Dacia,95,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Dacia,57,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Dacia,18,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Dacia,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Dacia,3,real.xlsx
+FI,2023,Personbil,bev,Electricity,Dacia,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Dacia,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Dacia,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Dacia,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Dacia,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Dacia,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Dacia,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Dacia,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Dacia,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Dacia,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Dacia,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Dacia,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Dacia,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Dacia,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Dacia,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Dacia,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Dacia,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Dacia,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Dacia,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dacia,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Dacia,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Dacia,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Dacia,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Dacia,0,real.xlsx
+FI,2022,Personbil,total,Total,Dangel,1,real.xlsx
+FI,2023,Personbil,total,Total,Dangel,0,real.xlsx
+FI,2024,Personbil,total,Total,Dangel,1,real.xlsx
+FI,2025,Personbil,total,Total,Dangel,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Dangel,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Dangel,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Dangel,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Dangel,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Dangel,1,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Dangel,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Dangel,1,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Dangel,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Dangel,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Dangel,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Dangel,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Dangel,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Dangel,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Dangel,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Dangel,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Dangel,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Dangel,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Dangel,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Dangel,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Dangel,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Dangel,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Dangel,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Dangel,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Dangel,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Dangel,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Dangel,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Dangel,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Dangel,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dangel,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Dangel,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Dangel,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Dangel,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Dangel,0,real.xlsx
+FI,2022,Personbil,total,Total,DFSK,0,real.xlsx
+FI,2023,Personbil,total,Total,DFSK,0,real.xlsx
+FI,2024,Personbil,total,Total,DFSK,0,real.xlsx
+FI,2025,Personbil,total,Total,DFSK,9,real.xlsx
+FI,2022,Personbil,petrol,Petrol,DFSK,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,DFSK,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,DFSK,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,DFSK,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,DFSK,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,DFSK,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,DFSK,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,DFSK,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,DFSK,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,DFSK,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,DFSK,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,DFSK,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,DFSK,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,DFSK,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,DFSK,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,DFSK,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),DFSK,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),DFSK,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),DFSK,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),DFSK,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,DFSK,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,DFSK,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,DFSK,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,DFSK,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),DFSK,9,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,DFSK,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,DFSK,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,DFSK,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,DFSK,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),DFSK,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,DFSK,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,DFSK,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,DFSK,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,DFSK,0,real.xlsx
+FI,2022,Personbil,total,Total,Muu,2,real.xlsx
+FI,2023,Personbil,total,Total,Muu,0,real.xlsx
+FI,2024,Personbil,total,Total,Muu,3,real.xlsx
+FI,2025,Personbil,total,Total,Muu,5,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Muu,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Muu,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Muu,1,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Muu,1,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Muu,1,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Muu,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Muu,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Muu,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Muu,1,real.xlsx
+FI,2023,Personbil,bev,Electricity,Muu,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Muu,2,real.xlsx
+FI,2025,Personbil,bev,Electricity,Muu,3,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Muu,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Muu,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Muu,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Muu,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Muu,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Muu,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Muu,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Muu,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Muu,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Muu,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Muu,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Muu,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Muu,1,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Muu,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Muu,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Muu,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Muu,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Muu,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Muu,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Muu,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Muu,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Muu,0,real.xlsx
+FI,2022,Personbil,total,Total,Dodge,0,real.xlsx
+FI,2023,Personbil,total,Total,Dodge,0,real.xlsx
+FI,2024,Personbil,total,Total,Dodge,0,real.xlsx
+FI,2025,Personbil,total,Total,Dodge,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Dodge,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Dodge,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Dodge,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Dodge,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Dodge,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Dodge,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Dodge,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Dodge,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Dodge,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Dodge,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Dodge,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Dodge,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Dodge,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Dodge,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Dodge,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Dodge,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Dodge,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Dodge,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Dodge,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Dodge,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Dodge,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Dodge,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Dodge,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Dodge,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Dodge,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Dodge,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Dodge,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Dodge,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dodge,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Dodge,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Dodge,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Dodge,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Dodge,0,real.xlsx
+FI,2022,Personbil,total,Total,Dongfeng,0,real.xlsx
+FI,2023,Personbil,total,Total,Dongfeng,0,real.xlsx
+FI,2024,Personbil,total,Total,Dongfeng,0,real.xlsx
+FI,2025,Personbil,total,Total,Dongfeng,3,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Dongfeng,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Dongfeng,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Dongfeng,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Dongfeng,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Dongfeng,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Dongfeng,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Dongfeng,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Dongfeng,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Dongfeng,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Dongfeng,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Dongfeng,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Dongfeng,3,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Dongfeng,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Dongfeng,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Dongfeng,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Dongfeng,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Dongfeng,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Dongfeng,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Dongfeng,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Dongfeng,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Dongfeng,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Dongfeng,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Dongfeng,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Dongfeng,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Dongfeng,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Dongfeng,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Dongfeng,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Dongfeng,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Dongfeng,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Dongfeng,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Dongfeng,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Dongfeng,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Dongfeng,0,real.xlsx
+FI,2022,Personbil,total,Total,DS,102,real.xlsx
+FI,2023,Personbil,total,Total,DS,92,real.xlsx
+FI,2024,Personbil,total,Total,DS,16,real.xlsx
+FI,2025,Personbil,total,Total,DS,31,real.xlsx
+FI,2022,Personbil,petrol,Petrol,DS,7,real.xlsx
+FI,2023,Personbil,petrol,Petrol,DS,3,real.xlsx
+FI,2024,Personbil,petrol,Petrol,DS,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,DS,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,DS,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,DS,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,DS,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,DS,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,DS,1,real.xlsx
+FI,2023,Personbil,bev,Electricity,DS,4,real.xlsx
+FI,2024,Personbil,bev,Electricity,DS,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,DS,4,real.xlsx
+FI,2022,Personbil,other,Hydrogen,DS,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,DS,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,DS,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,DS,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),DS,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),DS,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),DS,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),DS,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,DS,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,DS,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,DS,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,DS,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),DS,94,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),DS,85,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),DS,16,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),DS,27,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,DS,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,DS,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,DS,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,DS,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),DS,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),DS,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),DS,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),DS,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,DS,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,DS,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,DS,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,DS,0,real.xlsx
+FI,2022,Personbil,total,Total,Ferrari,12,real.xlsx
+FI,2023,Personbil,total,Total,Ferrari,19,real.xlsx
+FI,2024,Personbil,total,Total,Ferrari,21,real.xlsx
+FI,2025,Personbil,total,Total,Ferrari,16,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Ferrari,4,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Ferrari,4,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Ferrari,4,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Ferrari,6,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Ferrari,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Ferrari,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Ferrari,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Ferrari,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Ferrari,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Ferrari,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Ferrari,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Ferrari,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Ferrari,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Ferrari,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Ferrari,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Ferrari,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Ferrari,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Ferrari,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Ferrari,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Ferrari,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Ferrari,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Ferrari,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Ferrari,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Ferrari,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ferrari,8,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ferrari,15,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ferrari,17,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ferrari,10,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Ferrari,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Ferrari,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Ferrari,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Ferrari,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ferrari,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ferrari,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ferrari,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ferrari,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Ferrari,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Ferrari,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Ferrari,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Ferrari,0,real.xlsx
+FI,2022,Personbil,total,Total,Fiat,273,real.xlsx
+FI,2023,Personbil,total,Total,Fiat,179,real.xlsx
+FI,2024,Personbil,total,Total,Fiat,60,real.xlsx
+FI,2025,Personbil,total,Total,Fiat,58,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Fiat,159,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Fiat,62,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Fiat,43,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Fiat,21,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Fiat,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Fiat,1,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Fiat,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Fiat,2,real.xlsx
+FI,2022,Personbil,bev,Electricity,Fiat,114,real.xlsx
+FI,2023,Personbil,bev,Electricity,Fiat,116,real.xlsx
+FI,2024,Personbil,bev,Electricity,Fiat,17,real.xlsx
+FI,2025,Personbil,bev,Electricity,Fiat,35,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Fiat,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Fiat,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Fiat,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Fiat,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Fiat,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Fiat,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Fiat,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Fiat,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Fiat,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Fiat,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Fiat,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Fiat,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Fiat,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Fiat,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Fiat,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Fiat,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Fiat,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Fiat,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Fiat,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Fiat,0,real.xlsx
+FI,2022,Personbil,total,Total,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,total,Total,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,total,Total,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,total,Total,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Fiat-Capron,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Fiat-Capron,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Fiat-Capron,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Fiat-Capron,0,real.xlsx
+FI,2022,Personbil,total,Total,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,total,Total,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,total,Total,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,total,Total,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Fiat-Kabe,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Fiat-Kabe,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Fiat-Kabe,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Fiat-Kabe,0,real.xlsx
+FI,2022,Personbil,total,Total,Ford,3441,real.xlsx
+FI,2023,Personbil,total,Total,Ford,2443,real.xlsx
+FI,2024,Personbil,total,Total,Ford,2184,real.xlsx
+FI,2025,Personbil,total,Total,Ford,2884,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Ford,2416,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Ford,1522,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Ford,1156,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Ford,919,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Ford,160,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Ford,77,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Ford,216,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Ford,183,real.xlsx
+FI,2022,Personbil,bev,Electricity,Ford,334,real.xlsx
+FI,2023,Personbil,bev,Electricity,Ford,165,real.xlsx
+FI,2024,Personbil,bev,Electricity,Ford,350,real.xlsx
+FI,2025,Personbil,bev,Electricity,Ford,1172,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Ford,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Ford,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Ford,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Ford,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Ford,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Ford,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Ford,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Ford,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Ford,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Ford,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Ford,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Ford,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ford,504,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ford,662,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ford,419,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ford,606,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Ford,27,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Ford,17,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Ford,43,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Ford,4,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ford,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ford,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ford,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ford,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Ford,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Ford,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Ford,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Ford,0,real.xlsx
+FI,2022,Personbil,total,Total,GAC,0,real.xlsx
+FI,2023,Personbil,total,Total,GAC,0,real.xlsx
+FI,2024,Personbil,total,Total,GAC,0,real.xlsx
+FI,2025,Personbil,total,Total,GAC,26,real.xlsx
+FI,2022,Personbil,petrol,Petrol,GAC,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,GAC,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,GAC,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,GAC,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,GAC,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,GAC,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,GAC,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,GAC,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,GAC,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,GAC,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,GAC,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,GAC,26,real.xlsx
+FI,2022,Personbil,other,Hydrogen,GAC,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,GAC,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,GAC,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,GAC,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),GAC,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),GAC,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),GAC,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),GAC,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,GAC,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,GAC,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,GAC,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,GAC,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,GAC,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,GAC,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,GAC,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,GAC,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),GAC,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,GAC,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,GAC,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,GAC,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,GAC,0,real.xlsx
+FI,2022,Personbil,total,Total,Honda,280,real.xlsx
+FI,2023,Personbil,total,Total,Honda,201,real.xlsx
+FI,2024,Personbil,total,Total,Honda,203,real.xlsx
+FI,2025,Personbil,total,Total,Honda,132,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Honda,277,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Honda,198,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Honda,164,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Honda,119,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Honda,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Honda,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Honda,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Honda,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Honda,3,real.xlsx
+FI,2023,Personbil,bev,Electricity,Honda,2,real.xlsx
+FI,2024,Personbil,bev,Electricity,Honda,2,real.xlsx
+FI,2025,Personbil,bev,Electricity,Honda,1,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Honda,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Honda,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Honda,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Honda,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Honda,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Honda,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Honda,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Honda,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Honda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Honda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Honda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Honda,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Honda,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Honda,1,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Honda,37,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Honda,12,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Honda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Honda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Honda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Honda,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Honda,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Honda,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Honda,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Honda,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Honda,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Honda,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Honda,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Honda,0,real.xlsx
+FI,2022,Personbil,total,Total,Hyundai,2095,real.xlsx
+FI,2023,Personbil,total,Total,Hyundai,2445,real.xlsx
+FI,2024,Personbil,total,Total,Hyundai,3100,real.xlsx
+FI,2025,Personbil,total,Total,Hyundai,2138,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Hyundai,1174,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Hyundai,980,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Hyundai,1660,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Hyundai,1089,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Hyundai,23,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Hyundai,9,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Hyundai,5,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Hyundai,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Hyundai,667,real.xlsx
+FI,2023,Personbil,bev,Electricity,Hyundai,1211,real.xlsx
+FI,2024,Personbil,bev,Electricity,Hyundai,1069,real.xlsx
+FI,2025,Personbil,bev,Electricity,Hyundai,921,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Hyundai,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Hyundai,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Hyundai,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Hyundai,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Hyundai,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Hyundai,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Hyundai,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Hyundai,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Hyundai,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Hyundai,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Hyundai,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Hyundai,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Hyundai,231,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Hyundai,245,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Hyundai,366,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Hyundai,128,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Hyundai,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Hyundai,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Hyundai,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Hyundai,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Hyundai,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Hyundai,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Hyundai,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Hyundai,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Hyundai,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Hyundai,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Hyundai,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Hyundai,0,real.xlsx
+FI,2022,Personbil,total,Total,Isuzu,0,real.xlsx
+FI,2023,Personbil,total,Total,Isuzu,0,real.xlsx
+FI,2024,Personbil,total,Total,Isuzu,1,real.xlsx
+FI,2025,Personbil,total,Total,Isuzu,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Isuzu,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Isuzu,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Isuzu,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Isuzu,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Isuzu,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Isuzu,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Isuzu,1,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Isuzu,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Isuzu,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Isuzu,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Isuzu,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Isuzu,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Isuzu,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Isuzu,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Isuzu,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Isuzu,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Isuzu,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Isuzu,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Isuzu,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Isuzu,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Isuzu,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Isuzu,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Isuzu,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Isuzu,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Isuzu,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Isuzu,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Isuzu,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Isuzu,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Isuzu,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Isuzu,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Isuzu,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Isuzu,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Isuzu,0,real.xlsx
+FI,2022,Personbil,total,Total,JAC,0,real.xlsx
+FI,2023,Personbil,total,Total,JAC,1,real.xlsx
+FI,2024,Personbil,total,Total,JAC,1,real.xlsx
+FI,2025,Personbil,total,Total,JAC,8,real.xlsx
+FI,2022,Personbil,petrol,Petrol,JAC,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,JAC,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,JAC,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,JAC,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,JAC,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,JAC,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,JAC,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,JAC,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,JAC,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,JAC,1,real.xlsx
+FI,2024,Personbil,bev,Electricity,JAC,1,real.xlsx
+FI,2025,Personbil,bev,Electricity,JAC,8,real.xlsx
+FI,2022,Personbil,other,Hydrogen,JAC,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,JAC,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,JAC,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,JAC,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),JAC,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),JAC,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),JAC,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),JAC,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,JAC,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,JAC,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,JAC,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,JAC,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,JAC,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,JAC,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,JAC,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,JAC,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),JAC,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,JAC,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,JAC,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,JAC,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,JAC,0,real.xlsx
+FI,2022,Personbil,total,Total,Jaguar,56,real.xlsx
+FI,2023,Personbil,total,Total,Jaguar,29,real.xlsx
+FI,2024,Personbil,total,Total,Jaguar,21,real.xlsx
+FI,2025,Personbil,total,Total,Jaguar,5,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Jaguar,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Jaguar,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Jaguar,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Jaguar,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Jaguar,1,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Jaguar,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Jaguar,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Jaguar,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Jaguar,12,real.xlsx
+FI,2023,Personbil,bev,Electricity,Jaguar,11,real.xlsx
+FI,2024,Personbil,bev,Electricity,Jaguar,10,real.xlsx
+FI,2025,Personbil,bev,Electricity,Jaguar,2,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Jaguar,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Jaguar,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Jaguar,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Jaguar,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Jaguar,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Jaguar,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Jaguar,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Jaguar,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Jaguar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Jaguar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Jaguar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Jaguar,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jaguar,43,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jaguar,18,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jaguar,11,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jaguar,3,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Jaguar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Jaguar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Jaguar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Jaguar,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jaguar,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jaguar,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jaguar,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jaguar,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Jaguar,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Jaguar,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Jaguar,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Jaguar,0,real.xlsx
+FI,2022,Personbil,total,Total,Jeep,102,real.xlsx
+FI,2023,Personbil,total,Total,Jeep,54,real.xlsx
+FI,2024,Personbil,total,Total,Jeep,62,real.xlsx
+FI,2025,Personbil,total,Total,Jeep,84,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Jeep,3,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Jeep,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Jeep,7,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Jeep,13,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Jeep,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Jeep,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Jeep,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Jeep,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Jeep,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Jeep,15,real.xlsx
+FI,2024,Personbil,bev,Electricity,Jeep,26,real.xlsx
+FI,2025,Personbil,bev,Electricity,Jeep,24,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Jeep,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Jeep,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Jeep,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Jeep,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Jeep,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Jeep,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Jeep,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Jeep,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Jeep,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Jeep,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Jeep,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Jeep,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jeep,99,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jeep,39,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jeep,29,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Jeep,47,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Jeep,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Jeep,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Jeep,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Jeep,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jeep,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jeep,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jeep,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Jeep,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Jeep,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Jeep,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Jeep,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Jeep,0,real.xlsx
+FI,2022,Personbil,total,Total,Seres,0,real.xlsx
+FI,2023,Personbil,total,Total,Seres,0,real.xlsx
+FI,2024,Personbil,total,Total,Seres,3,real.xlsx
+FI,2025,Personbil,total,Total,Seres,12,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Seres,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Seres,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Seres,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Seres,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Seres,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Seres,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Seres,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Seres,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Seres,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Seres,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Seres,3,real.xlsx
+FI,2025,Personbil,bev,Electricity,Seres,12,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Seres,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Seres,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Seres,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Seres,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Seres,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Seres,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Seres,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Seres,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Seres,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Seres,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Seres,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Seres,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Seres,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Seres,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Seres,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Seres,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seres,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Seres,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Seres,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Seres,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Seres,0,real.xlsx
+FI,2022,Personbil,total,Total,KG Mobility,0,real.xlsx
+FI,2023,Personbil,total,Total,KG Mobility,0,real.xlsx
+FI,2024,Personbil,total,Total,KG Mobility,20,real.xlsx
+FI,2025,Personbil,total,Total,KG Mobility,38,real.xlsx
+FI,2022,Personbil,petrol,Petrol,KG Mobility,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,KG Mobility,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,KG Mobility,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,KG Mobility,4,real.xlsx
+FI,2022,Personbil,diesel,Diesel,KG Mobility,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,KG Mobility,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,KG Mobility,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,KG Mobility,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,KG Mobility,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,KG Mobility,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,KG Mobility,20,real.xlsx
+FI,2025,Personbil,bev,Electricity,KG Mobility,34,real.xlsx
+FI,2022,Personbil,other,Hydrogen,KG Mobility,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,KG Mobility,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,KG Mobility,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,KG Mobility,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),KG Mobility,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),KG Mobility,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),KG Mobility,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),KG Mobility,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,KG Mobility,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,KG Mobility,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,KG Mobility,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,KG Mobility,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,KG Mobility,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,KG Mobility,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,KG Mobility,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,KG Mobility,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),KG Mobility,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,KG Mobility,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,KG Mobility,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,KG Mobility,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,KG Mobility,0,real.xlsx
+FI,2022,Personbil,total,Total,Kia,6903,real.xlsx
+FI,2023,Personbil,total,Total,Kia,6605,real.xlsx
+FI,2024,Personbil,total,Total,Kia,5316,real.xlsx
+FI,2025,Personbil,total,Total,Kia,5536,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Kia,5046,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Kia,4247,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Kia,3397,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Kia,2842,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Kia,40,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Kia,107,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Kia,19,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Kia,1,real.xlsx
+FI,2022,Personbil,bev,Electricity,Kia,801,real.xlsx
+FI,2023,Personbil,bev,Electricity,Kia,1045,real.xlsx
+FI,2024,Personbil,bev,Electricity,Kia,832,real.xlsx
+FI,2025,Personbil,bev,Electricity,Kia,1749,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Kia,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Kia,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Kia,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Kia,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Kia,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Kia,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Kia,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Kia,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Kia,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Kia,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Kia,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Kia,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Kia,1016,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Kia,1206,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Kia,1068,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Kia,944,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Kia,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Kia,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Kia,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Kia,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Kia,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Kia,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Kia,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Kia,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Kia,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Kia,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Kia,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Kia,0,real.xlsx
+FI,2022,Personbil,total,Total,Knaus,0,real.xlsx
+FI,2023,Personbil,total,Total,Knaus,0,real.xlsx
+FI,2024,Personbil,total,Total,Knaus,0,real.xlsx
+FI,2025,Personbil,total,Total,Knaus,1,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Knaus,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Knaus,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Knaus,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Knaus,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Knaus,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Knaus,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Knaus,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Knaus,1,real.xlsx
+FI,2022,Personbil,bev,Electricity,Knaus,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Knaus,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Knaus,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Knaus,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Knaus,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Knaus,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Knaus,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Knaus,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Knaus,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Knaus,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Knaus,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Knaus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Knaus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Knaus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Knaus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Knaus,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Knaus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Knaus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Knaus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Knaus,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Knaus,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Knaus,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Knaus,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Knaus,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Knaus,0,real.xlsx
+FI,2022,Personbil,total,Total,Lada,0,real.xlsx
+FI,2023,Personbil,total,Total,Lada,0,real.xlsx
+FI,2024,Personbil,total,Total,Lada,0,real.xlsx
+FI,2025,Personbil,total,Total,Lada,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Lada,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Lada,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Lada,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Lada,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Lada,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Lada,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Lada,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Lada,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Lada,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Lada,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Lada,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Lada,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Lada,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Lada,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Lada,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Lada,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Lada,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Lada,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Lada,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Lada,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Lada,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Lada,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Lada,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Lada,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Lada,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Lada,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Lada,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Lada,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lada,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Lada,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Lada,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Lada,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Lada,0,real.xlsx
+FI,2022,Personbil,total,Total,Lamborghini,0,real.xlsx
+FI,2023,Personbil,total,Total,Lamborghini,2,real.xlsx
+FI,2024,Personbil,total,Total,Lamborghini,1,real.xlsx
+FI,2025,Personbil,total,Total,Lamborghini,18,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Lamborghini,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Lamborghini,2,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Lamborghini,1,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Lamborghini,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Lamborghini,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Lamborghini,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Lamborghini,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Lamborghini,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Lamborghini,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Lamborghini,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Lamborghini,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Lamborghini,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Lamborghini,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Lamborghini,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Lamborghini,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Lamborghini,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Lamborghini,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Lamborghini,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Lamborghini,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Lamborghini,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Lamborghini,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Lamborghini,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Lamborghini,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Lamborghini,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lamborghini,18,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Lamborghini,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Lamborghini,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Lamborghini,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Lamborghini,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lamborghini,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Lamborghini,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Lamborghini,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Lamborghini,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Lamborghini,0,real.xlsx
+FI,2022,Personbil,total,Total,Land Rover,311,real.xlsx
+FI,2023,Personbil,total,Total,Land Rover,480,real.xlsx
+FI,2024,Personbil,total,Total,Land Rover,289,real.xlsx
+FI,2025,Personbil,total,Total,Land Rover,337,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Land Rover,2,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Land Rover,2,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Land Rover,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Land Rover,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Land Rover,7,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Land Rover,5,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Land Rover,3,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Land Rover,3,real.xlsx
+FI,2022,Personbil,bev,Electricity,Land Rover,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Land Rover,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Land Rover,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Land Rover,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Land Rover,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Land Rover,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Land Rover,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Land Rover,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Land Rover,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Land Rover,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Land Rover,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Land Rover,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Land Rover,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Land Rover,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Land Rover,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Land Rover,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Land Rover,302,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Land Rover,473,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Land Rover,286,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Land Rover,334,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Land Rover,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Land Rover,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Land Rover,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Land Rover,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Land Rover,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Land Rover,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Land Rover,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Land Rover,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Land Rover,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Land Rover,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Land Rover,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Land Rover,0,real.xlsx
+FI,2022,Personbil,total,Total,Lexus,257,real.xlsx
+FI,2023,Personbil,total,Total,Lexus,401,real.xlsx
+FI,2024,Personbil,total,Total,Lexus,435,real.xlsx
+FI,2025,Personbil,total,Total,Lexus,435,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Lexus,154,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Lexus,120,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Lexus,269,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Lexus,273,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Lexus,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Lexus,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Lexus,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Lexus,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Lexus,8,real.xlsx
+FI,2023,Personbil,bev,Electricity,Lexus,57,real.xlsx
+FI,2024,Personbil,bev,Electricity,Lexus,38,real.xlsx
+FI,2025,Personbil,bev,Electricity,Lexus,31,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Lexus,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Lexus,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Lexus,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Lexus,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Lexus,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Lexus,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Lexus,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Lexus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Lexus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Lexus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Lexus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Lexus,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lexus,95,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lexus,224,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lexus,128,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lexus,131,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Lexus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Lexus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Lexus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Lexus,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lexus,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lexus,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lexus,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lexus,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Lexus,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Lexus,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Lexus,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Lexus,0,real.xlsx
+FI,2022,Personbil,total,Total,Lotus,0,real.xlsx
+FI,2023,Personbil,total,Total,Lotus,0,real.xlsx
+FI,2024,Personbil,total,Total,Lotus,0,real.xlsx
+FI,2025,Personbil,total,Total,Lotus,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Lotus,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Lotus,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Lotus,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Lotus,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Lotus,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Lotus,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Lotus,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Lotus,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Lotus,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Lotus,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Lotus,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Lotus,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Lotus,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Lotus,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Lotus,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Lotus,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Lotus,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Lotus,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Lotus,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Lotus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Lotus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Lotus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Lotus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Lotus,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Lotus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Lotus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Lotus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Lotus,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Lotus,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Lotus,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Lotus,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Lotus,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Lotus,0,real.xlsx
+FI,2022,Personbil,total,Total,MAN,24,real.xlsx
+FI,2023,Personbil,total,Total,MAN,35,real.xlsx
+FI,2024,Personbil,total,Total,MAN,48,real.xlsx
+FI,2025,Personbil,total,Total,MAN,54,real.xlsx
+FI,2022,Personbil,petrol,Petrol,MAN,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,MAN,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,MAN,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,MAN,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,MAN,24,real.xlsx
+FI,2023,Personbil,diesel,Diesel,MAN,35,real.xlsx
+FI,2024,Personbil,diesel,Diesel,MAN,48,real.xlsx
+FI,2025,Personbil,diesel,Diesel,MAN,54,real.xlsx
+FI,2022,Personbil,bev,Electricity,MAN,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,MAN,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,MAN,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,MAN,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,MAN,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,MAN,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,MAN,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,MAN,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),MAN,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),MAN,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),MAN,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),MAN,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,MAN,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,MAN,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,MAN,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,MAN,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,MAN,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,MAN,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,MAN,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,MAN,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),MAN,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,MAN,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,MAN,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,MAN,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,MAN,0,real.xlsx
+FI,2022,Personbil,total,Total,Maserati,1,real.xlsx
+FI,2023,Personbil,total,Total,Maserati,2,real.xlsx
+FI,2024,Personbil,total,Total,Maserati,8,real.xlsx
+FI,2025,Personbil,total,Total,Maserati,4,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Maserati,1,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Maserati,2,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Maserati,1,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Maserati,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Maserati,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Maserati,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Maserati,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Maserati,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Maserati,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Maserati,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Maserati,7,real.xlsx
+FI,2025,Personbil,bev,Electricity,Maserati,4,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Maserati,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Maserati,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Maserati,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Maserati,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Maserati,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Maserati,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Maserati,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Maserati,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Maserati,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Maserati,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Maserati,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Maserati,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Maserati,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Maserati,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Maserati,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Maserati,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maserati,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Maserati,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Maserati,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Maserati,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Maserati,0,real.xlsx
+FI,2022,Personbil,total,Total,Maxus,129,real.xlsx
+FI,2023,Personbil,total,Total,Maxus,97,real.xlsx
+FI,2024,Personbil,total,Total,Maxus,47,real.xlsx
+FI,2025,Personbil,total,Total,Maxus,5,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Maxus,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Maxus,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Maxus,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Maxus,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Maxus,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Maxus,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Maxus,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Maxus,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Maxus,129,real.xlsx
+FI,2023,Personbil,bev,Electricity,Maxus,97,real.xlsx
+FI,2024,Personbil,bev,Electricity,Maxus,47,real.xlsx
+FI,2025,Personbil,bev,Electricity,Maxus,5,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Maxus,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Maxus,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Maxus,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Maxus,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Maxus,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Maxus,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Maxus,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Maxus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Maxus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Maxus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Maxus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Maxus,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Maxus,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Maxus,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Maxus,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Maxus,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Maxus,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Maxus,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Maxus,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Maxus,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Maxus,0,real.xlsx
+FI,2022,Personbil,total,Total,Mazda,745,real.xlsx
+FI,2023,Personbil,total,Total,Mazda,1106,real.xlsx
+FI,2024,Personbil,total,Total,Mazda,871,real.xlsx
+FI,2025,Personbil,total,Total,Mazda,753,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Mazda,610,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Mazda,793,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Mazda,600,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Mazda,474,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Mazda,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Mazda,7,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Mazda,13,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Mazda,2,real.xlsx
+FI,2022,Personbil,bev,Electricity,Mazda,25,real.xlsx
+FI,2023,Personbil,bev,Electricity,Mazda,6,real.xlsx
+FI,2024,Personbil,bev,Electricity,Mazda,3,real.xlsx
+FI,2025,Personbil,bev,Electricity,Mazda,77,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Mazda,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Mazda,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Mazda,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Mazda,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Mazda,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Mazda,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Mazda,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Mazda,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Mazda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Mazda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Mazda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Mazda,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mazda,110,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mazda,300,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mazda,255,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mazda,200,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Mazda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Mazda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Mazda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Mazda,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mazda,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mazda,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mazda,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mazda,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Mazda,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Mazda,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Mazda,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Mazda,0,real.xlsx
+FI,2022,Personbil,total,Total,McLaren,0,real.xlsx
+FI,2023,Personbil,total,Total,McLaren,4,real.xlsx
+FI,2024,Personbil,total,Total,McLaren,3,real.xlsx
+FI,2025,Personbil,total,Total,McLaren,7,real.xlsx
+FI,2022,Personbil,petrol,Petrol,McLaren,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,McLaren,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,McLaren,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,McLaren,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,McLaren,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,McLaren,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,McLaren,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,McLaren,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,McLaren,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,McLaren,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,McLaren,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,McLaren,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,McLaren,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,McLaren,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,McLaren,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,McLaren,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),McLaren,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),McLaren,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),McLaren,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),McLaren,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,McLaren,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,McLaren,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,McLaren,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,McLaren,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),McLaren,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),McLaren,4,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),McLaren,3,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),McLaren,7,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,McLaren,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,McLaren,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,McLaren,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,McLaren,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),McLaren,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),McLaren,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),McLaren,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),McLaren,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,McLaren,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,McLaren,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,McLaren,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,McLaren,0,real.xlsx
+FI,2022,Personbil,total,Total,Mercedes-Benz,5111,real.xlsx
+FI,2023,Personbil,total,Total,Mercedes-Benz,5373,real.xlsx
+FI,2024,Personbil,total,Total,Mercedes-Benz,3882,real.xlsx
+FI,2025,Personbil,total,Total,Mercedes-Benz,3480,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Mercedes-Benz,947,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Mercedes-Benz,303,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Mercedes-Benz,143,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Mercedes-Benz,68,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Mercedes-Benz,1135,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Mercedes-Benz,843,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Mercedes-Benz,643,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Mercedes-Benz,591,real.xlsx
+FI,2022,Personbil,bev,Electricity,Mercedes-Benz,847,real.xlsx
+FI,2023,Personbil,bev,Electricity,Mercedes-Benz,2032,real.xlsx
+FI,2024,Personbil,bev,Electricity,Mercedes-Benz,1284,real.xlsx
+FI,2025,Personbil,bev,Electricity,Mercedes-Benz,1428,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Mercedes-Benz,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Mercedes-Benz,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Mercedes-Benz,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Mercedes-Benz,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Mercedes-Benz,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Mercedes-Benz,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Mercedes-Benz,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Mercedes-Benz,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Mercedes-Benz,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Mercedes-Benz,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Mercedes-Benz,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Mercedes-Benz,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mercedes-Benz,1781,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mercedes-Benz,1975,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mercedes-Benz,1616,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mercedes-Benz,1234,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Mercedes-Benz,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Mercedes-Benz,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Mercedes-Benz,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Mercedes-Benz,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mercedes-Benz,401,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mercedes-Benz,220,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mercedes-Benz,196,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mercedes-Benz,159,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Mercedes-Benz,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Mercedes-Benz,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Mercedes-Benz,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Mercedes-Benz,0,real.xlsx
+FI,2022,Personbil,total,Total,MG,0,real.xlsx
+FI,2023,Personbil,total,Total,MG,0,real.xlsx
+FI,2024,Personbil,total,Total,MG,140,real.xlsx
+FI,2025,Personbil,total,Total,MG,500,real.xlsx
+FI,2022,Personbil,petrol,Petrol,MG,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,MG,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,MG,84,real.xlsx
+FI,2025,Personbil,petrol,Petrol,MG,147,real.xlsx
+FI,2022,Personbil,diesel,Diesel,MG,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,MG,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,MG,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,MG,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,MG,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,MG,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,MG,41,real.xlsx
+FI,2025,Personbil,bev,Electricity,MG,312,real.xlsx
+FI,2022,Personbil,other,Hydrogen,MG,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,MG,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,MG,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,MG,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),MG,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),MG,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),MG,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),MG,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,MG,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,MG,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,MG,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,MG,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),MG,15,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),MG,41,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,MG,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,MG,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,MG,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,MG,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),MG,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,MG,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,MG,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,MG,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,MG,0,real.xlsx
+FI,2022,Personbil,total,Total,Mini,207,real.xlsx
+FI,2023,Personbil,total,Total,Mini,203,real.xlsx
+FI,2024,Personbil,total,Total,Mini,127,real.xlsx
+FI,2025,Personbil,total,Total,Mini,302,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Mini,33,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Mini,18,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Mini,25,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Mini,10,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Mini,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Mini,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Mini,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Mini,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Mini,79,real.xlsx
+FI,2023,Personbil,bev,Electricity,Mini,99,real.xlsx
+FI,2024,Personbil,bev,Electricity,Mini,71,real.xlsx
+FI,2025,Personbil,bev,Electricity,Mini,292,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Mini,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Mini,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Mini,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Mini,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Mini,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Mini,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Mini,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Mini,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Mini,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Mini,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Mini,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Mini,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mini,95,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mini,86,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mini,31,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mini,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Mini,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Mini,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Mini,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Mini,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mini,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mini,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mini,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mini,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Mini,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Mini,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Mini,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Mini,0,real.xlsx
+FI,2022,Personbil,total,Total,Mitsubishi,895,real.xlsx
+FI,2023,Personbil,total,Total,Mitsubishi,593,real.xlsx
+FI,2024,Personbil,total,Total,Mitsubishi,625,real.xlsx
+FI,2025,Personbil,total,Total,Mitsubishi,647,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Mitsubishi,29,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Mitsubishi,142,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Mitsubishi,344,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Mitsubishi,221,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Mitsubishi,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Mitsubishi,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Mitsubishi,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Mitsubishi,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mitsubishi,866,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mitsubishi,451,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mitsubishi,281,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Mitsubishi,426,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mitsubishi,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mitsubishi,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mitsubishi,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Mitsubishi,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Mitsubishi,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Mitsubishi,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Mitsubishi,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Mitsubishi,0,real.xlsx
+FI,2022,Personbil,total,Total,Morgan,0,real.xlsx
+FI,2023,Personbil,total,Total,Morgan,0,real.xlsx
+FI,2024,Personbil,total,Total,Morgan,0,real.xlsx
+FI,2025,Personbil,total,Total,Morgan,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Morgan,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Morgan,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Morgan,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Morgan,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Morgan,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Morgan,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Morgan,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Morgan,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Morgan,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Morgan,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Morgan,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Morgan,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Morgan,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Morgan,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Morgan,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Morgan,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Morgan,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Morgan,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Morgan,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Morgan,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Morgan,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Morgan,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Morgan,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Morgan,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Morgan,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Morgan,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Morgan,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Morgan,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Morgan,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Morgan,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Morgan,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Morgan,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Morgan,0,real.xlsx
+FI,2022,Personbil,total,Total,Nissan,2937,real.xlsx
+FI,2023,Personbil,total,Total,Nissan,2640,real.xlsx
+FI,2024,Personbil,total,Total,Nissan,2956,real.xlsx
+FI,2025,Personbil,total,Total,Nissan,2309,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Nissan,1972,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Nissan,1652,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Nissan,2503,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Nissan,2035,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Nissan,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Nissan,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Nissan,2,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Nissan,4,real.xlsx
+FI,2022,Personbil,bev,Electricity,Nissan,965,real.xlsx
+FI,2023,Personbil,bev,Electricity,Nissan,988,real.xlsx
+FI,2024,Personbil,bev,Electricity,Nissan,451,real.xlsx
+FI,2025,Personbil,bev,Electricity,Nissan,270,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Nissan,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Nissan,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Nissan,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Nissan,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Nissan,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Nissan,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Nissan,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Nissan,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Nissan,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Nissan,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Nissan,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Nissan,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Nissan,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Nissan,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Nissan,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Nissan,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Nissan,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Nissan,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Nissan,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Nissan,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Nissan,0,real.xlsx
+FI,2022,Personbil,total,Total,Opel,2396,real.xlsx
+FI,2023,Personbil,total,Total,Opel,1904,real.xlsx
+FI,2024,Personbil,total,Total,Opel,1077,real.xlsx
+FI,2025,Personbil,total,Total,Opel,449,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Opel,1939,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Opel,711,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Opel,965,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Opel,351,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Opel,72,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Opel,20,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Opel,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Opel,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Opel,292,real.xlsx
+FI,2023,Personbil,bev,Electricity,Opel,836,real.xlsx
+FI,2024,Personbil,bev,Electricity,Opel,34,real.xlsx
+FI,2025,Personbil,bev,Electricity,Opel,84,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Opel,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Opel,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Opel,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Opel,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Opel,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Opel,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Opel,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Opel,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Opel,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Opel,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Opel,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Opel,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Opel,93,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Opel,337,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Opel,78,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Opel,14,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Opel,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Opel,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Opel,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Opel,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Opel,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Opel,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Opel,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Opel,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Opel,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Opel,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Opel,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Opel,0,real.xlsx
+FI,2022,Personbil,total,Total,Peugeot,2050,real.xlsx
+FI,2023,Personbil,total,Total,Peugeot,2438,real.xlsx
+FI,2024,Personbil,total,Total,Peugeot,1183,real.xlsx
+FI,2025,Personbil,total,Total,Peugeot,806,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Peugeot,1171,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Peugeot,665,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Peugeot,888,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Peugeot,469,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Peugeot,50,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Peugeot,12,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Peugeot,9,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Peugeot,2,real.xlsx
+FI,2022,Personbil,bev,Electricity,Peugeot,452,real.xlsx
+FI,2023,Personbil,bev,Electricity,Peugeot,1476,real.xlsx
+FI,2024,Personbil,bev,Electricity,Peugeot,228,real.xlsx
+FI,2025,Personbil,bev,Electricity,Peugeot,276,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Peugeot,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Peugeot,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Peugeot,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Peugeot,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Peugeot,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Peugeot,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Peugeot,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Peugeot,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Peugeot,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Peugeot,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Peugeot,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Peugeot,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Peugeot,377,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Peugeot,285,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Peugeot,58,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Peugeot,59,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Peugeot,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Peugeot,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Peugeot,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Peugeot,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Peugeot,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Peugeot,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Peugeot,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Peugeot,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Peugeot,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Peugeot,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Peugeot,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Peugeot,0,real.xlsx
+FI,2022,Personbil,total,Total,Poessl,1,real.xlsx
+FI,2023,Personbil,total,Total,Poessl,1,real.xlsx
+FI,2024,Personbil,total,Total,Poessl,1,real.xlsx
+FI,2025,Personbil,total,Total,Poessl,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Poessl,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Poessl,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Poessl,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Poessl,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Poessl,1,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Poessl,1,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Poessl,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Poessl,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Poessl,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Poessl,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Poessl,1,real.xlsx
+FI,2025,Personbil,bev,Electricity,Poessl,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Poessl,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Poessl,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Poessl,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Poessl,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Poessl,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Poessl,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Poessl,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Poessl,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Poessl,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Poessl,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Poessl,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Poessl,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Poessl,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Poessl,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Poessl,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Poessl,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Poessl,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Poessl,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Poessl,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Poessl,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Poessl,0,real.xlsx
+FI,2022,Personbil,total,Total,Polestar,895,real.xlsx
+FI,2023,Personbil,total,Total,Polestar,947,real.xlsx
+FI,2024,Personbil,total,Total,Polestar,901,real.xlsx
+FI,2025,Personbil,total,Total,Polestar,1498,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Polestar,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Polestar,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Polestar,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Polestar,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Polestar,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Polestar,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Polestar,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Polestar,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Polestar,893,real.xlsx
+FI,2023,Personbil,bev,Electricity,Polestar,947,real.xlsx
+FI,2024,Personbil,bev,Electricity,Polestar,901,real.xlsx
+FI,2025,Personbil,bev,Electricity,Polestar,1498,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Polestar,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Polestar,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Polestar,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Polestar,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Polestar,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Polestar,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Polestar,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Polestar,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Polestar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Polestar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Polestar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Polestar,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polestar,2,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Polestar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Polestar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Polestar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Polestar,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polestar,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Polestar,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Polestar,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Polestar,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Polestar,0,real.xlsx
+FI,2022,Personbil,total,Total,Polster,0,real.xlsx
+FI,2023,Personbil,total,Total,Polster,0,real.xlsx
+FI,2024,Personbil,total,Total,Polster,0,real.xlsx
+FI,2025,Personbil,total,Total,Polster,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Polster,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Polster,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Polster,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Polster,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Polster,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Polster,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Polster,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Polster,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Polster,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Polster,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Polster,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Polster,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Polster,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Polster,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Polster,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Polster,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Polster,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Polster,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Polster,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Polster,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Polster,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Polster,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Polster,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Polster,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Polster,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Polster,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Polster,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Polster,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Polster,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Polster,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Polster,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Polster,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Polster,0,real.xlsx
+FI,2022,Personbil,total,Total,Porsche,385,real.xlsx
+FI,2023,Personbil,total,Total,Porsche,238,real.xlsx
+FI,2024,Personbil,total,Total,Porsche,418,real.xlsx
+FI,2025,Personbil,total,Total,Porsche,405,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Porsche,23,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Porsche,17,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Porsche,7,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Porsche,14,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Porsche,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Porsche,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Porsche,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Porsche,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Porsche,191,real.xlsx
+FI,2023,Personbil,bev,Electricity,Porsche,129,real.xlsx
+FI,2024,Personbil,bev,Electricity,Porsche,251,real.xlsx
+FI,2025,Personbil,bev,Electricity,Porsche,302,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Porsche,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Porsche,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Porsche,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Porsche,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Porsche,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Porsche,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Porsche,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Porsche,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Porsche,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Porsche,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Porsche,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Porsche,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Porsche,171,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Porsche,92,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Porsche,160,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Porsche,89,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Porsche,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Porsche,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Porsche,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Porsche,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Porsche,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Porsche,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Porsche,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Porsche,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Porsche,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Porsche,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Porsche,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Porsche,0,real.xlsx
+FI,2022,Personbil,total,Total,Renault,1524,real.xlsx
+FI,2023,Personbil,total,Total,Renault,731,real.xlsx
+FI,2024,Personbil,total,Total,Renault,914,real.xlsx
+FI,2025,Personbil,total,Total,Renault,1412,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Renault,919,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Renault,436,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Renault,676,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Renault,874,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Renault,23,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Renault,42,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Renault,26,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Renault,10,real.xlsx
+FI,2022,Personbil,bev,Electricity,Renault,363,real.xlsx
+FI,2023,Personbil,bev,Electricity,Renault,188,real.xlsx
+FI,2024,Personbil,bev,Electricity,Renault,189,real.xlsx
+FI,2025,Personbil,bev,Electricity,Renault,502,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Renault,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Renault,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Renault,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Renault,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Renault,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Renault,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Renault,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Renault,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Renault,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Renault,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Renault,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Renault,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Renault,219,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Renault,65,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Renault,23,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Renault,26,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Renault,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Renault,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Renault,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Renault,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Renault,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Renault,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Renault,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Renault,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Renault,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Renault,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Renault,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Renault,0,real.xlsx
+FI,2022,Personbil,total,Total,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,total,Total,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,total,Total,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,total,Total,Rolls-Royce,1,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Rolls-Royce,1,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Rolls-Royce,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Rolls-Royce,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Rolls-Royce,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Rolls-Royce,0,real.xlsx
+FI,2022,Personbil,total,Total,Seat,398,real.xlsx
+FI,2023,Personbil,total,Total,Seat,379,real.xlsx
+FI,2024,Personbil,total,Total,Seat,222,real.xlsx
+FI,2025,Personbil,total,Total,Seat,309,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Seat,238,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Seat,125,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Seat,148,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Seat,166,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Seat,66,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Seat,46,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Seat,8,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Seat,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Seat,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Seat,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Seat,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Seat,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Seat,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Seat,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Seat,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Seat,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Seat,78,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Seat,32,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Seat,1,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Seat,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Seat,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Seat,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Seat,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Seat,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seat,16,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seat,176,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seat,65,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Seat,143,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Seat,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Seat,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Seat,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Seat,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seat,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seat,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seat,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Seat,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Seat,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Seat,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Seat,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Seat,0,real.xlsx
+FI,2022,Personbil,total,Total,Skoda,6755,real.xlsx
+FI,2023,Personbil,total,Total,Skoda,8821,real.xlsx
+FI,2024,Personbil,total,Total,Skoda,7379,real.xlsx
+FI,2025,Personbil,total,Total,Skoda,7087,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Skoda,3148,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Skoda,3425,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Skoda,3561,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Skoda,2668,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Skoda,1431,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Skoda,999,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Skoda,582,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Skoda,451,real.xlsx
+FI,2022,Personbil,bev,Electricity,Skoda,1163,real.xlsx
+FI,2023,Personbil,bev,Electricity,Skoda,2474,real.xlsx
+FI,2024,Personbil,bev,Electricity,Skoda,1695,real.xlsx
+FI,2025,Personbil,bev,Electricity,Skoda,3257,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Skoda,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Skoda,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Skoda,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Skoda,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Skoda,419,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Skoda,370,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Skoda,83,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Skoda,1,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Skoda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Skoda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Skoda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Skoda,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skoda,594,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skoda,1553,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skoda,1458,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skoda,710,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Skoda,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Skoda,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Skoda,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Skoda,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skoda,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skoda,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skoda,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skoda,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Skoda,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Skoda,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Skoda,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Skoda,0,real.xlsx
+FI,2022,Personbil,total,Total,Skywell,0,real.xlsx
+FI,2023,Personbil,total,Total,Skywell,0,real.xlsx
+FI,2024,Personbil,total,Total,Skywell,0,real.xlsx
+FI,2025,Personbil,total,Total,Skywell,6,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Skywell,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Skywell,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Skywell,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Skywell,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Skywell,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Skywell,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Skywell,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Skywell,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Skywell,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Skywell,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Skywell,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Skywell,6,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Skywell,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Skywell,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Skywell,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Skywell,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Skywell,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Skywell,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Skywell,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Skywell,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Skywell,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Skywell,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Skywell,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Skywell,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Skywell,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Skywell,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Skywell,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Skywell,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Skywell,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Skywell,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Skywell,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Skywell,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Skywell,0,real.xlsx
+FI,2022,Personbil,total,Total,Smart,1,real.xlsx
+FI,2023,Personbil,total,Total,Smart,2,real.xlsx
+FI,2024,Personbil,total,Total,Smart,173,real.xlsx
+FI,2025,Personbil,total,Total,Smart,471,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Smart,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Smart,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Smart,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Smart,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Smart,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Smart,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Smart,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Smart,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Smart,1,real.xlsx
+FI,2023,Personbil,bev,Electricity,Smart,2,real.xlsx
+FI,2024,Personbil,bev,Electricity,Smart,173,real.xlsx
+FI,2025,Personbil,bev,Electricity,Smart,471,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Smart,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Smart,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Smart,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Smart,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Smart,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Smart,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Smart,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Smart,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Smart,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Smart,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Smart,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Smart,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Smart,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Smart,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Smart,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Smart,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Smart,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Smart,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Smart,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Smart,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Smart,0,real.xlsx
+FI,2022,Personbil,total,Total,Sprintcar,0,real.xlsx
+FI,2023,Personbil,total,Total,Sprintcar,0,real.xlsx
+FI,2024,Personbil,total,Total,Sprintcar,0,real.xlsx
+FI,2025,Personbil,total,Total,Sprintcar,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Sprintcar,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Sprintcar,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Sprintcar,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Sprintcar,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Sprintcar,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Sprintcar,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Sprintcar,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Sprintcar,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Sprintcar,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Sprintcar,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Sprintcar,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Sprintcar,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Sprintcar,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Sprintcar,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Sprintcar,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Sprintcar,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Sprintcar,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Sprintcar,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Sprintcar,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Sprintcar,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Sprintcar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Sprintcar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Sprintcar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Sprintcar,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Sprintcar,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Sprintcar,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Sprintcar,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Sprintcar,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Sprintcar,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Sprintcar,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Sprintcar,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Sprintcar,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Sprintcar,0,real.xlsx
+FI,2022,Personbil,total,Total,Ssangyong,2,real.xlsx
+FI,2023,Personbil,total,Total,Ssangyong,14,real.xlsx
+FI,2024,Personbil,total,Total,Ssangyong,22,real.xlsx
+FI,2025,Personbil,total,Total,Ssangyong,0,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Ssangyong,1,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Ssangyong,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Ssangyong,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Ssangyong,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Ssangyong,1,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Ssangyong,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Ssangyong,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Ssangyong,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Ssangyong,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Ssangyong,14,real.xlsx
+FI,2024,Personbil,bev,Electricity,Ssangyong,22,real.xlsx
+FI,2025,Personbil,bev,Electricity,Ssangyong,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Ssangyong,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Ssangyong,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Ssangyong,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Ssangyong,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Ssangyong,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Ssangyong,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Ssangyong,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Ssangyong,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Ssangyong,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Ssangyong,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Ssangyong,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Ssangyong,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Ssangyong,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Ssangyong,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Ssangyong,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Ssangyong,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Ssangyong,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Ssangyong,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Ssangyong,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Ssangyong,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Ssangyong,0,real.xlsx
+FI,2022,Personbil,total,Total,Subaru,257,real.xlsx
+FI,2023,Personbil,total,Total,Subaru,271,real.xlsx
+FI,2024,Personbil,total,Total,Subaru,423,real.xlsx
+FI,2025,Personbil,total,Total,Subaru,382,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Subaru,234,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Subaru,214,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Subaru,292,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Subaru,282,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Subaru,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Subaru,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Subaru,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Subaru,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Subaru,23,real.xlsx
+FI,2023,Personbil,bev,Electricity,Subaru,57,real.xlsx
+FI,2024,Personbil,bev,Electricity,Subaru,131,real.xlsx
+FI,2025,Personbil,bev,Electricity,Subaru,100,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Subaru,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Subaru,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Subaru,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Subaru,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Subaru,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Subaru,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Subaru,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Subaru,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Subaru,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Subaru,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Subaru,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Subaru,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Subaru,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Subaru,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Subaru,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Subaru,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Subaru,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Subaru,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Subaru,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Subaru,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Subaru,0,real.xlsx
+FI,2022,Personbil,total,Total,Suzuki,741,real.xlsx
+FI,2023,Personbil,total,Total,Suzuki,697,real.xlsx
+FI,2024,Personbil,total,Total,Suzuki,761,real.xlsx
+FI,2025,Personbil,total,Total,Suzuki,609,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Suzuki,719,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Suzuki,676,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Suzuki,750,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Suzuki,607,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Suzuki,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Suzuki,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Suzuki,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Suzuki,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Suzuki,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Suzuki,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Suzuki,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Suzuki,0,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Suzuki,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Suzuki,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Suzuki,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Suzuki,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Suzuki,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Suzuki,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Suzuki,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Suzuki,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Suzuki,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Suzuki,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Suzuki,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Suzuki,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Suzuki,22,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Suzuki,21,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Suzuki,11,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Suzuki,2,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Suzuki,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Suzuki,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Suzuki,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Suzuki,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Suzuki,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Suzuki,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Suzuki,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Suzuki,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Suzuki,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Suzuki,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Suzuki,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Suzuki,0,real.xlsx
+FI,2022,Personbil,total,Total,Tesla,1689,real.xlsx
+FI,2023,Personbil,total,Total,Tesla,6139,real.xlsx
+FI,2024,Personbil,total,Total,Tesla,3717,real.xlsx
+FI,2025,Personbil,total,Total,Tesla,2618,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Tesla,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Tesla,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Tesla,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Tesla,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Tesla,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Tesla,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Tesla,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Tesla,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Tesla,1689,real.xlsx
+FI,2023,Personbil,bev,Electricity,Tesla,6139,real.xlsx
+FI,2024,Personbil,bev,Electricity,Tesla,3717,real.xlsx
+FI,2025,Personbil,bev,Electricity,Tesla,2618,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Tesla,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Tesla,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Tesla,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Tesla,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Tesla,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Tesla,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Tesla,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Tesla,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Tesla,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Tesla,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Tesla,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Tesla,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Tesla,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Tesla,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Tesla,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Tesla,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Tesla,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Tesla,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Tesla,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Tesla,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Tesla,0,real.xlsx
+FI,2022,Personbil,total,Total,Toyota,14464,real.xlsx
+FI,2023,Personbil,total,Total,Toyota,14268,real.xlsx
+FI,2024,Personbil,total,Total,Toyota,12464,real.xlsx
+FI,2025,Personbil,total,Total,Toyota,11371,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Toyota,13351,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Toyota,12231,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Toyota,10947,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Toyota,8793,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Toyota,165,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Toyota,154,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Toyota,97,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Toyota,116,real.xlsx
+FI,2022,Personbil,bev,Electricity,Toyota,191,real.xlsx
+FI,2023,Personbil,bev,Electricity,Toyota,772,real.xlsx
+FI,2024,Personbil,bev,Electricity,Toyota,286,real.xlsx
+FI,2025,Personbil,bev,Electricity,Toyota,531,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Toyota,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Toyota,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Toyota,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Toyota,4,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Toyota,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Toyota,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Toyota,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Toyota,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Toyota,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Toyota,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Toyota,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Toyota,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Toyota,757,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Toyota,1104,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Toyota,1121,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Toyota,1907,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Toyota,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Toyota,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Toyota,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Toyota,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Toyota,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Toyota,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Toyota,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Toyota,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Toyota,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Toyota,7,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Toyota,13,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Toyota,20,real.xlsx
+FI,2022,Personbil,total,Total,Volkswagen,7122,real.xlsx
+FI,2023,Personbil,total,Total,Volkswagen,7637,real.xlsx
+FI,2024,Personbil,total,Total,Volkswagen,6578,real.xlsx
+FI,2025,Personbil,total,Total,Volkswagen,7999,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Volkswagen,3663,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Volkswagen,2896,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Volkswagen,2811,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Volkswagen,2645,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Volkswagen,862,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Volkswagen,656,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Volkswagen,459,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Volkswagen,333,real.xlsx
+FI,2022,Personbil,bev,Electricity,Volkswagen,1947,real.xlsx
+FI,2023,Personbil,bev,Electricity,Volkswagen,3277,real.xlsx
+FI,2024,Personbil,bev,Electricity,Volkswagen,2593,real.xlsx
+FI,2025,Personbil,bev,Electricity,Volkswagen,3551,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Volkswagen,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Volkswagen,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Volkswagen,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Volkswagen,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Volkswagen,71,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Volkswagen,38,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Volkswagen,30,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Volkswagen,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Volkswagen,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Volkswagen,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Volkswagen,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Volkswagen,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volkswagen,579,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volkswagen,770,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volkswagen,685,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volkswagen,1470,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Volkswagen,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Volkswagen,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Volkswagen,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Volkswagen,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volkswagen,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volkswagen,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volkswagen,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volkswagen,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Volkswagen,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Volkswagen,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Volkswagen,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Volkswagen,0,real.xlsx
+FI,2022,Personbil,total,Total,Volvo,6705,real.xlsx
+FI,2023,Personbil,total,Total,Volvo,7288,real.xlsx
+FI,2024,Personbil,total,Total,Volvo,7801,real.xlsx
+FI,2025,Personbil,total,Total,Volvo,5854,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Volvo,1054,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Volvo,412,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Volvo,289,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Volvo,305,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Volvo,588,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Volvo,240,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Volvo,10,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Volvo,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Volvo,1309,real.xlsx
+FI,2023,Personbil,bev,Electricity,Volvo,2666,real.xlsx
+FI,2024,Personbil,bev,Electricity,Volvo,3804,real.xlsx
+FI,2025,Personbil,bev,Electricity,Volvo,2368,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Volvo,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Volvo,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Volvo,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Volvo,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Volvo,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Volvo,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Volvo,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Volvo,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Volvo,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Volvo,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Volvo,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Volvo,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volvo,3754,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volvo,3970,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volvo,3698,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Volvo,3181,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Volvo,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Volvo,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Volvo,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Volvo,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volvo,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volvo,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volvo,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Volvo,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Volvo,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Volvo,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Volvo,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Volvo,0,real.xlsx
+FI,2022,Personbil,total,Total,Xpeng,0,real.xlsx
+FI,2023,Personbil,total,Total,Xpeng,0,real.xlsx
+FI,2024,Personbil,total,Total,Xpeng,0,real.xlsx
+FI,2025,Personbil,total,Total,Xpeng,105,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Xpeng,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Xpeng,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Xpeng,0,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Xpeng,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Xpeng,0,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Xpeng,0,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Xpeng,0,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Xpeng,0,real.xlsx
+FI,2022,Personbil,bev,Electricity,Xpeng,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Xpeng,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Xpeng,0,real.xlsx
+FI,2025,Personbil,bev,Electricity,Xpeng,105,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Xpeng,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Xpeng,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Xpeng,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Xpeng,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Xpeng,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Xpeng,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Xpeng,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Xpeng,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Xpeng,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Xpeng,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Xpeng,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Xpeng,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Xpeng,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Xpeng,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Xpeng,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Xpeng,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Xpeng,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Xpeng,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Xpeng,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Xpeng,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Xpeng,0,real.xlsx
+FI,2022,Personbil,total,Total,Others,19,real.xlsx
+FI,2023,Personbil,total,Total,Others,17,real.xlsx
+FI,2024,Personbil,total,Total,Others,19,real.xlsx
+FI,2025,Personbil,total,Total,Others,15,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Others,1,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Others,1,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Others,1,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Others,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Others,16,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Others,11,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Others,3,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Others,3,real.xlsx
+FI,2022,Personbil,bev,Electricity,Others,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Others,3,real.xlsx
+FI,2024,Personbil,bev,Electricity,Others,12,real.xlsx
+FI,2025,Personbil,bev,Electricity,Others,11,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Others,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Others,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Others,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Others,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Others,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Others,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Others,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Others,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Others,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Others,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Others,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Others,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Others,2,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Others,2,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Others,3,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Others,1,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Others,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Others,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Others,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Others,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Others,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Others,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Others,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Others,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Others,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Others,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Others,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Others,0,real.xlsx
+FI,2022,Personbil,total,Total,Campervans,1446,real.xlsx
+FI,2023,Personbil,total,Total,Campervans,1394,real.xlsx
+FI,2024,Personbil,total,Total,Campervans,1463,real.xlsx
+FI,2025,Personbil,total,Total,Campervans,1276,real.xlsx
+FI,2022,Personbil,petrol,Petrol,Campervans,0,real.xlsx
+FI,2023,Personbil,petrol,Petrol,Campervans,0,real.xlsx
+FI,2024,Personbil,petrol,Petrol,Campervans,1,real.xlsx
+FI,2025,Personbil,petrol,Petrol,Campervans,0,real.xlsx
+FI,2022,Personbil,diesel,Diesel,Campervans,1446,real.xlsx
+FI,2023,Personbil,diesel,Diesel,Campervans,1394,real.xlsx
+FI,2024,Personbil,diesel,Diesel,Campervans,1461,real.xlsx
+FI,2025,Personbil,diesel,Diesel,Campervans,1275,real.xlsx
+FI,2022,Personbil,bev,Electricity,Campervans,0,real.xlsx
+FI,2023,Personbil,bev,Electricity,Campervans,0,real.xlsx
+FI,2024,Personbil,bev,Electricity,Campervans,1,real.xlsx
+FI,2025,Personbil,bev,Electricity,Campervans,1,real.xlsx
+FI,2022,Personbil,other,Hydrogen,Campervans,0,real.xlsx
+FI,2023,Personbil,other,Hydrogen,Campervans,0,real.xlsx
+FI,2024,Personbil,other,Hydrogen,Campervans,0,real.xlsx
+FI,2025,Personbil,other,Hydrogen,Campervans,0,real.xlsx
+FI,2022,Personbil,other,Natural gas (CNG),Campervans,0,real.xlsx
+FI,2023,Personbil,other,Natural gas (CNG),Campervans,0,real.xlsx
+FI,2024,Personbil,other,Natural gas (CNG),Campervans,0,real.xlsx
+FI,2025,Personbil,other,Natural gas (CNG),Campervans,0,real.xlsx
+FI,2022,Personbil,other,Petrol/CNG,Campervans,0,real.xlsx
+FI,2023,Personbil,other,Petrol/CNG,Campervans,0,real.xlsx
+FI,2024,Personbil,other,Petrol/CNG,Campervans,0,real.xlsx
+FI,2025,Personbil,other,Petrol/CNG,Campervans,0,real.xlsx
+FI,2022,Personbil,phev,Petrol/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2023,Personbil,phev,Petrol/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2024,Personbil,phev,Petrol/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2025,Personbil,phev,Petrol/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2022,Personbil,other,Petrol/Ethanol,Campervans,0,real.xlsx
+FI,2023,Personbil,other,Petrol/Ethanol,Campervans,0,real.xlsx
+FI,2024,Personbil,other,Petrol/Ethanol,Campervans,0,real.xlsx
+FI,2025,Personbil,other,Petrol/Ethanol,Campervans,0,real.xlsx
+FI,2022,Personbil,phev,Diesel/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2023,Personbil,phev,Diesel/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2024,Personbil,phev,Diesel/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2025,Personbil,phev,Diesel/Electricity (plug-in hybrid),Campervans,0,real.xlsx
+FI,2022,Personbil,other,Diesel/Biodiesel,Campervans,0,real.xlsx
+FI,2023,Personbil,other,Diesel/Biodiesel,Campervans,0,real.xlsx
+FI,2024,Personbil,other,Diesel/Biodiesel,Campervans,0,real.xlsx
+FI,2025,Personbil,other,Diesel/Biodiesel,Campervans,0,real.xlsx

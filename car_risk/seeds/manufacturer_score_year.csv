@@ -1,0 +1,33 @@
+parent_company,year,leverage_score,margin_score,ev_score,weakness_0_100,status
+Volkswagen Group,2022,5,4,1,33.75,Complete
+Volkswagen Group,2023,5,4,2,27.5,Complete
+Volkswagen Group,2024,5,3,2,36.25,Complete
+Volkswagen Group,2025,5,2,2,45,Complete
+Volvo Cars,2022,5,3,,,Missing inputs
+Volvo Cars,2023,5,3,,,Missing inputs
+Volvo Cars,2024,5,3,,,Missing inputs
+Volvo Cars,2025,5,2,,,Missing inputs
+Stellantis,2022,5,5,,,Missing inputs
+Stellantis,2023,5,5,1,25,Complete
+Stellantis,2024,5,3,1,42.5,Complete
+Stellantis,2025,5,1,1,60,Complete
+Toyota Motor,2022,5,4,1,33.75,Complete
+Toyota Motor,2023,5,5,1,25,Complete
+Toyota Motor,2024,5,5,,,Missing inputs
+Toyota Motor,2025,5,4,1,33.75,Complete
+Hyundai Motor Group,2022,,3,,,Missing inputs
+Hyundai Motor Group,2023,,4,,,Missing inputs
+Hyundai Motor Group,2024,,4,1,,Missing inputs
+Hyundai Motor Group,2025,,3,1,,Missing inputs
+BMW Group,2022,5,4,2,27.5,Complete
+BMW Group,2023,5,4,2,27.5,Complete
+BMW Group,2024,5,3,3,30,Complete
+BMW Group,2025,5,3,3,30,Complete
+Mercedes-Benz Group,2022,5,5,1,25,Complete
+Mercedes-Benz Group,2023,5,5,2,18.75,Complete
+Mercedes-Benz Group,2024,5,4,2,27.5,Complete
+Mercedes-Benz Group,2025,5,3,2,36.25,Complete
+Tesla,2022,5,5,5,0,Complete
+Tesla,2023,5,4,5,8.75,Complete
+Tesla,2024,5,4,5,8.75,Complete
+Tesla,2025,5,3,5,17.5,Complete

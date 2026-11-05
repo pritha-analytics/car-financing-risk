@@ -1,0 +1,1301 @@
+country,year,vehicle_type,fuel_class,fuel_raw,brand,registrations,source_file
+SE,2021,Personbil,petrol,Bensin,Alfa Romeo,11,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Alpine,1,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Audi,938,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Bentley,7,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,BMW,415,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Cadillac,13,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Chevrolet,12,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Citroen,644,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Dacia,367,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,DS,47,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Ferrari,6,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Fiat,71,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Ford,1391,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Honda,42,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Hyundai,1206,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Jaguar,11,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Jeep,8,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Kia,1131,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Lamborghini,6,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Land Rover,23,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Maserati,3,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Mazda,220,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Mercedes-Benz,447,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,MINI,221,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Mitsubishi,1,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Morgan,2,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Nissan,443,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Opel,462,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Övriga,17,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Peugeot,744,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Porsche,209,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Renault,934,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,SEAT,745,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Skoda,741,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Subaru,227,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Suzuki,407,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Toyota,318,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Volkswagen,2027,sweden 2021 bensin .xlsx
+SE,2021,Personbil,petrol,Bensin,Volvo,2540,sweden 2021 bensin .xlsx
+SE,2021,Personbil,diesel,Diesel,Audi,471,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,BMW,624,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Chevrolet,9,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Citroen,112,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Dacia,106,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Fiat,314,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Ford,170,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Hyundai,6,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Iveco,4,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Jaguar,7,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Kia,5,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Land Rover,20,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,MAN,5,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Mazda,3,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Mercedes-Benz,877,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,MINI,1,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Nissan,2,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Opel,31,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Övriga,1,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Peugeot,152,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Renault,107,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,SEAT,39,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Skoda,361,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Toyota,101,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Volkswagen,1503,sweden 2021 diesel.xlsx
+SE,2021,Personbil,diesel,Diesel,Volvo,3151,sweden 2021 diesel.xlsx
+SE,2021,Personbil,bev,EL,Audi,521,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,BMW,748,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Citroen,87,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,DS,5,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Fiat,71,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Ford,898,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Honda,47,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Hyundai,1096,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Jaguar,9,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Kia,2226,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Lexus,44,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Maxus,12,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Mazda,152,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Mercedes-Benz,322,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,MG,472,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,MINI,293,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Nissan,1516,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Opel,274,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Övriga,8,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Peugeot,617,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Polestar,1164,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Porsche,313,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Renault,1425,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,SEAT,145,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Skoda,905,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,smart,1,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Tesla,2749,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Toyota,27,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Volkswagen,3303,sweden 2021 el.xlsx
+SE,2021,Personbil,bev,EL,Volvo,632,sweden 2021 el.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Ford,263,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Honda,165,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Hyundai,63,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Kia,164,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Lexus,206,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Lynk & Co,33,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Renault,16,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Suzuki,171,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,hybrid,Elhybrid,Toyota,3227,sweden 2021 elhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Audi,295,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,BMW,1698,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Citroen,34,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,DS,27,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Ferrari,2,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Ford,892,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Hyundai,299,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Jaguar,5,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Jeep,49,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Kia,4109,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Land Rover,85,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Lynk & Co,466,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Mercedes-Benz,1587,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,MG,648,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,MINI,178,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Mitsubishi,17,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Opel,52,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Peugeot,281,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Porsche,124,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Renault,352,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,SEAT,164,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Skoda,433,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Suzuki,12,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Toyota,831,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Volkswagen,1059,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,phev,Laddhybrid,Volvo,4536,sweden 2021 laddhybrid.xlsx
+SE,2021,Personbil,total,,Alfa Romeo,11,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Alpine,1,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Audi,2232,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Bentley,7,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,BMW,3485,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Cadillac,13,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Chevrolet,21,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Citroen,877,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Dacia,473,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,DS,79,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Ferrari,8,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Fiat,458,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Ford,3628,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Honda,254,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Hyundai,2671,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Iveco,4,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Jaguar,32,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Jeep,57,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Kia,7635,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Lamborghini,6,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Land Rover,128,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Lexus,250,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Lynk & Co,499,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,MAN,5,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Maserati,3,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Maxus,12,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Mazda,375,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Mercedes-Benz,3233,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,MG,1120,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,MINI,693,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Mitsubishi,18,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Morgan,2,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Nissan,1961,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Opel,819,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Övriga,30,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Peugeot,1794,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Polestar,1164,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Porsche,646,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Renault,2834,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,SEAT,1206,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Skoda,2489,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,smart,1,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Subaru,651,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Suzuki,594,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Tesla,2749,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Toyota,4505,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Volkswagen,8002,sweden 2021 total .xlsx
+SE,2021,Personbil,total,,Volvo,10863,sweden 2021 total .xlsx
+SE,2022,Personbil,petrol,Bensin,Alfa Romeo,88,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Alpine,13,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Audi,5050,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Bentley,25,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,BMW,2108,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Cadillac,11,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Chevrolet,43,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Citroen,1734,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Dacia,2258,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,DS,339,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Ferrari,57,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Fiat,333,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Ford,1420,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,GMC,1,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Honda,575,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Hyundai,3046,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Jaguar,41,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Jeep,1,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Kia,2851,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Lamborghini,54,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Land Rover,102,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Lexus,1,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Maserati,3,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Mazda,1208,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,McLaren,17,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Mercedes-Benz,2791,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,MINI,991,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Mitsubishi,269,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Morgan,21,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Nissan,2309,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Opel,1388,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Övriga,74,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Peugeot,3134,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Porsche,1062,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Renault,2384,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,SEAT,2628,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Skoda,3448,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Subaru,199,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Suzuki,1241,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Toyota,1103,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Volkswagen,11492,sweden 2022 bensin.xlsx
+SE,2022,Personbil,petrol,Bensin,Volvo,7067,sweden 2022 bensin.xlsx
+SE,2022,Personbil,diesel,Diesel,Audi,4033,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,BMW,1848,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Chevrolet,27,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Citroen,272,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Dacia,667,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Fiat,1840,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Ford,1083,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Hyundai,8,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Iveco,43,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Jaguar,4,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Kia,32,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Land Rover,115,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Lexus,2,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,MAN,80,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Mazda,3,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Mercedes-Benz,4045,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Opel,19,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Övriga,12,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Peugeot,564,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Renault,443,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,SEAT,165,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Skoda,2522,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Toyota,270,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Volkswagen,6163,sweden 2022 diesel.xlsx
+SE,2022,Personbil,diesel,Diesel,Volvo,8861,sweden 2022 diesel.xlsx
+SE,2022,Personbil,bev,EL,Audi,3767,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,BMW,5326,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,BYD,1088,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Citroen,1006,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,DS,113,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Fiat,603,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Ford,2239,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Geely,13,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,GWM,145,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Honda,118,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Hyundai,1390,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Jaguar,19,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Kia,11017,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Lexus,62,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Maxus,218,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Mazda,584,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Mercedes-Benz,3038,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,MG,7095,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,MINI,1379,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Nissan,4062,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Opel,1079,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Övriga,274,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Peugeot,2893,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Polestar,4465,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Porsche,823,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Renault,1587,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,SEAT,2331,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Skoda,4359,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,smart,3,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Subaru,98,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Tesla,9186,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Toyota,249,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Volkswagen,12643,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Volvo,11755,sweden 2022 el.xlsx
+SE,2022,Personbil,bev,EL,Xpeng,10,sweden 2022 el.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Ford,719,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Honda,498,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Hyundai,154,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Kia,1878,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Lexus,783,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Lynk & Co,121,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Mercedes-Benz,4,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Renault,825,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Suzuki,231,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,hybrid,Elhybrid,Toyota,20244,sweden 2022 elhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Audi,991,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Bentley,5,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,BMW,7281,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Citroen,366,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,DS,110,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Ferrari,15,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Ford,4091,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Hyundai,1271,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Jaguar,39,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Jeep,342,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Kia,14071,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Land Rover,241,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,LEVC,7,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Lexus,379,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Lynk & Co,1990,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Mazda,1022,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Mercedes-Benz,5875,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,MG,1361,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,MINI,473,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Mitsubishi,297,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Opel,244,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Peugeot,1226,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Polestar,8,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Porsche,784,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Renault,835,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,SEAT,377,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Skoda,687,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Suzuki,112,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Toyota,1415,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Volkswagen,2497,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,phev,Laddhybrid,Volvo,18212,sweden 2022 laddhybrid.xlsx
+SE,2022,Personbil,total,,Alfa Romeo,88,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Alpine,13,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Audi,13872,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Bentley,30,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,BMW,16564,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,BYD,1088,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Cadillac,11,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Chevrolet,72,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Citroen,3378,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Dacia,2925,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,DS,562,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Ferrari,72,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Fiat,2779,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Ford,10680,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Geely,13,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,GMC,1,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,GWM,145,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Honda,1191,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Hyundai,5869,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Iveco,43,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Jaguar,103,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Jeep,345,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Kia,29849,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Lamborghini,54,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Land Rover,462,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,LEVC,7,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Lexus,1227,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Lynk & Co,2111,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,MAN,80,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Maserati,3,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Maxus,218,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Mazda,2817,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,McLaren,17,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Mercedes-Benz,15764,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,MG,8456,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,MINI,2843,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Mitsubishi,566,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Morgan,21,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Nissan,6371,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Opel,2732,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Övriga,365,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Peugeot,7817,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Polestar,4473,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Porsche,2669,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Renault,6074,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,SEAT,5725,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Skoda,11730,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,smart,3,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Subaru,2077,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Suzuki,1632,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Tesla,9186,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Toyota,23283,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Volkswagen,33718,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Volvo,45899,sweden 2022 total .xlsx
+SE,2022,Personbil,total,,Xpeng,10,sweden 2022 total .xlsx
+SE,2023,Personbil,petrol,Bensin,Alfa Romeo,105,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Alpine,5,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Aston Martin,2,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Audi,6134,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Bentley,25,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,BMW,1621,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Cadillac,14,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Chevrolet,34,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Citroen,2652,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,CUPRA,1271,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Dacia,2378,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,DS,195,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Ferrari,40,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Fiat,476,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Ford,1035,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Honda,11,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Hyundai,3022,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,INEOS,14,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Jaguar,18,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Kia,2041,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Lamborghini,58,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Land Rover,57,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Lexus,8,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Maserati,2,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Mazda,1305,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,McLaren,10,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Mercedes-Benz,1915,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,MG,11,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,MINI,889,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Mitsubishi,343,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Morgan,9,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Nissan,2698,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Opel,2026,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Övriga,63,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Peugeot,6066,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Polestar,4,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Porsche,1322,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Renault,3234,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,SEAT,1831,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Skoda,4157,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,SsangYong,1,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Subaru,61,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Suzuki,1079,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Toyota,742,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Volkswagen,7852,sweden 2023 bensin.xlsx
+SE,2023,Personbil,petrol,Bensin,Volvo,5553,sweden 2023 bensin.xlsx
+SE,2023,Personbil,diesel,Diesel,Audi,3442,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,BMW,1016,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Chevrolet,28,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Citroen,227,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,CUPRA,19,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Dacia,613,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Fiat,1220,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Ford,965,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Hyundai,6,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,INEOS,30,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Iveco,35,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Jaguar,2,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Kia,1,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Land Rover,56,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,MAN,42,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Mazda,57,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Mercedes-Benz,3097,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Nissan,66,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Opel,5,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Övriga,32,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Peugeot,297,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Renault,435,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,SEAT,51,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Skoda,1828,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,SsangYong,2,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Toyota,223,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Volkswagen,5010,sweden 2023 diesel.xlsx
+SE,2023,Personbil,diesel,Diesel,Volvo,5016,sweden 2023 diesel.xlsx
+SE,2023,Personbil,bev,EL,Audi,6528,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,BMW,7371,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,BYD,3450,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Citroen,695,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,CUPRA,1415,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Dacia,1,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,DS,34,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Fiat,195,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Fisker,88,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Ford,443,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Geely,87,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,GWM,701,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Honda,79,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Hongqi,86,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Hyundai,1648,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,JAC,11,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Jaguar,15,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Jeep,20,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Kia,9176,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Lexus,76,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Lotus,20,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Maxus,120,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Mazda,380,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Mercedes-Benz,4096,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,MG,6619,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,MINI,920,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,NIO,201,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Nissan,2665,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Opel,727,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Övriga,52,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Peugeot,988,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Polestar,3634,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Porsche,680,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Renault,1085,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,SEAT,87,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Skoda,6329,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,smart,7,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Subaru,150,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Tesla,20388,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Toyota,1277,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Volkswagen,16464,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Volvo,12932,sweden 2023 el.xlsx
+SE,2023,Personbil,bev,EL,Xpeng,235,sweden 2023 el.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Alfa Romeo,48,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Ford,175,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Honda,724,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Hyundai,83,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Kia,857,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Lexus,1637,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Övriga,7,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Renault,654,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Suzuki,301,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,hybrid,Elhybrid,Toyota,19057,sweden 2023 elhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Alfa Romeo,80,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Audi,2423,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Bentley,4,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,BMW,5591,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Citroen,168,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,CUPRA,1119,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,DS,83,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Ferrari,33,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Ford,2051,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,GWM,5,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Honda,55,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Hyundai,800,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Jaguar,24,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Jeep,121,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Kia,12318,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Land Rover,298,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,LEVC,2,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Lexus,873,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Lynk & Co,1462,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Mazda,1447,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,McLaren,5,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Mercedes-Benz,5793,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,MG,259,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,MINI,243,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Mitsubishi,363,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Opel,77,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Peugeot,379,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Porsche,952,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Renault,394,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,SEAT,186,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Skoda,934,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Suzuki,46,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Toyota,2182,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Volkswagen,2478,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,phev,Laddhybrid,Volvo,17810,sweden 2023 laddhybrid.xlsx
+SE,2023,Personbil,total,,Alfa Romeo,233,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Alpine,5,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Aston Martin,2,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Audi,18540,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Bentley,29,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,BMW,15599,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,BYD,3450,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Cadillac,14,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Chevrolet,63,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Citroen,3742,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,CUPRA,3824,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Dacia,2992,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,DS,312,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Ferrari,73,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Fiat,1895,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Fisker,88,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Ford,6677,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Geely,87,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,GWM,706,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Honda,869,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Hongqi,86,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Hyundai,5559,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,INEOS,44,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Iveco,35,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,JAC,11,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Jaguar,59,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Jeep,142,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Kia,24393,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Lamborghini,58,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Land Rover,411,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,LEVC,2,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Lexus,2594,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Lotus,20,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Lynk & Co,1462,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,MAN,42,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Maserati,2,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Maxus,120,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Mazda,3189,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,McLaren,15,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Mercedes-Benz,14901,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,MG,6889,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,MINI,2052,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Mitsubishi,706,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Morgan,9,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,NIO,201,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Nissan,5429,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Opel,2835,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Övriga,163,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Peugeot,7730,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Polestar,3638,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Porsche,2954,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Renault,5802,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,SEAT,2484,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Skoda,13969,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,smart,7,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,SsangYong,3,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Subaru,2917,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Suzuki,1470,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Tesla,20388,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Toyota,23483,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Volkswagen,32799,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Volvo,41312,sweden 2023 total .xlsx
+SE,2023,Personbil,total,,Xpeng,235,sweden 2023 total .xlsx
+SE,2024,Personbil,petrol,Bensin,Abarth,1,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Alfa Romeo,22,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Alpine,7,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Aston Martin,16,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Audi,5810,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Bentley,3,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,BMW,1557,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Cadillac,2,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Chevrolet,43,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Citroen,1892,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,CUPRA,2297,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Dacia,3054,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,DS,10,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Ferrari,29,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Fiat,371,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Ford,854,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Geely,4,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Honda,11,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Hyundai,1453,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,INEOS,28,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Jaguar,17,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Jeep,43,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Kia,2282,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Koenigsegg,2,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Lamborghini,63,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Land Rover,60,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Lexus,9,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Lotus,13,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Maserati,12,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Mazda,763,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,McLaren,18,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Mercedes-Benz,2345,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,MG,265,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,MINI,407,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Mitsubishi,326,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Morgan,10,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Nissan,1988,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Opel,2234,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Övriga,49,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Peugeot,8868,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Porsche,1080,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Renault,1579,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,SEAT,2488,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Skoda,4966,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Subaru,407,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Suzuki,1188,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Toyota,536,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Volkswagen,9946,sweden 2024 bensin.xlsx
+SE,2024,Personbil,petrol,Bensin,Volvo,4019,sweden 2024 bensin.xlsx
+SE,2024,Personbil,diesel,Diesel,Audi,2744,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,BMW,1047,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Chevrolet,35,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Citroen,115,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,CUPRA,12,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Dacia,196,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,DS,4,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Fiat,1492,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Ford,869,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,INEOS,38,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Iveco,20,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Jaguar,1,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Land Rover,51,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,MAN,46,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Mazda,153,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Mercedes-Benz,2792,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Nissan,46,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Opel,4,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Övriga,8,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Peugeot,345,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Renault,569,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,SEAT,87,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Skoda,2562,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,SsangYong,8,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Toyota,429,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Volkswagen,4607,sweden 2024 diesel.xlsx
+SE,2024,Personbil,diesel,Diesel,Volvo,1277,sweden 2024 diesel.xlsx
+SE,2024,Personbil,bev,EL,Abarth,1,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Audi,4123,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,BMW,4640,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,BYD,819,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Cadillac,20,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Citroen,28,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,CUPRA,2457,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Fiat,39,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Fisker,83,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Ford,502,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Geely,86,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,GWM,97,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Honda,342,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Hongqi,127,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Hyundai,747,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,JAC,13,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Jaguar,9,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Jeep,9,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Kia,6092,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Lexus,57,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Lotus,41,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Lynk & Co,1,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Maserati,4,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Maxus,43,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Mazda,2,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Mercedes-Benz,4673,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,MG,2553,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,MINI,540,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,NIO,124,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Nissan,939,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Opel,34,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Övriga,42,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Peugeot,274,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Polestar,5909,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Porsche,887,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Renault,827,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Skoda,3841,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,smart,80,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,SsangYong,18,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Subaru,178,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Tesla,21894,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Toyota,637,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Volkswagen,11323,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Volvo,17250,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Xpeng,746,sweden 2024 el.xlsx
+SE,2024,Personbil,bev,EL,Zeekr,1176,sweden 2024 el.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Dacia,20,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Ford,108,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Honda,668,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Hyundai,124,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Kia,530,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Koenigsegg,1,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Lexus,1545,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Mazda,180,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,MG,118,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Nissan,447,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Övriga,5,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Renault,959,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Subaru,1051,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Suzuki,388,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Toyota,17759,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,hybrid,Elhybrid,Volvo,1,sweden 2024 elhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Alfa Romeo,43,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Audi,1844,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,BMW,5365,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,BYD,72,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Citroen,8,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,CUPRA,669,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,DS,22,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Ferrari,49,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Ford,1153,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,GWM,2,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Honda,64,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Hyundai,665,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Jaguar,35,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Jeep,6,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Kia,10234,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Lamborghini,8,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Land Rover,356,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,LEVC,1,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Lexus,739,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Lynk & Co,1049,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Mazda,1188,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,McLaren,9,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Mercedes-Benz,7174,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,MG,113,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,MINI,87,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Mitsubishi,207,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Opel,8,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Övriga,1,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Peugeot,70,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Porsche,1496,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Renault,88,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,SEAT,18,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Skoda,1695,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Suzuki,56,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Toyota,1577,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Volkswagen,2537,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,phev,Laddhybrid,Volvo,24405,sweden 2024 laddhybrid.xlsx
+SE,2024,Personbil,total,,Abarth,2,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Alfa Romeo,65,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Alpine,7,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Aston Martin,16,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Audi,14521,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Bentley,3,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,BMW,12609,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,BYD,891,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Cadillac,22,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Chevrolet,78,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Citroen,2043,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,CUPRA,5435,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Dacia,3270,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,DS,36,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Ferrari,78,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Fiat,1902,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Fisker,83,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Ford,4621,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Geely,103,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,GWM,99,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Honda,1085,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Hongqi,127,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Hyundai,2991,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,INEOS,66,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Iveco,22,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,JAC,13,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Jaguar,62,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Jeep,58,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Kia,19138,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Koenigsegg,3,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Lamborghini,71,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Land Rover,467,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,LEVC,1,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Lexus,2350,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Lotus,54,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Lynk & Co,1050,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,MAN,46,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Maserati,16,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Maxus,43,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Mazda,2286,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,McLaren,27,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Mercedes-Benz,16984,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,MG,3049,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,MINI,1034,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Mitsubishi,533,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Morgan,10,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,NIO,124,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Nissan,3420,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Opel,2280,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Övriga,118,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Peugeot,9557,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Polestar,5909,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Porsche,3463,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Renault,4022,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,SEAT,2612,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Skoda,13391,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,smart,80,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,SsangYong,26,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Subaru,4598,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Suzuki,1645,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Tesla,21894,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Toyota,20943,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Volkswagen,29156,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Volvo,46952,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Xpeng,746,sweden 2024 total .xlsx
+SE,2024,Personbil,total,,Zeekr,1176,sweden 2024 total .xlsx
+SE,2025,Personbil,petrol,Bensin,Alfa Romeo,57,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Alpine,8,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Aston Martin,10,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Audi,4345,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Bentley,3,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,BMW,1795,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Chevrolet,81,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Citroen,1083,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,CUPRA,3078,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Dacia,2891,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,DFSK,13,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Dodge,1,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,DS,1,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Ferrari,55,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Fiat,262,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Ford,829,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Honda,10,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Hyundai,1262,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,INEOS,4,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Jaguar,7,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Jeep,68,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Kia,3363,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Koenigsegg,2,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Lamborghini,15,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Land Rover,41,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Lotus,7,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Maserati,8,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Mazda,354,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,McLaren,7,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Mercedes-Benz,1747,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,MG,104,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,MINI,111,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Mitsubishi,186,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Morgan,11,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Nissan,1873,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Opel,1980,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Övriga,49,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Peugeot,8541,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Porsche,758,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Renault,713,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,SEAT,1650,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Skoda,6150,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Subaru,80,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Suzuki,814,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Toyota,406,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Volkswagen,10449,sweden 2025 bensin.xlsx
+SE,2025,Personbil,petrol,Bensin,Volvo,2637,sweden 2025 bensin.xlsx
+SE,2025,Personbil,diesel,Diesel,Audi,2779,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,BMW,610,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Chevrolet,33,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Citroen,90,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,DS,44,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Fiat,2384,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Ford,1157,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,INEOS,40,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Iveco,18,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Kia,1,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Land Rover,67,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,MAN,42,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Mazda,121,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Mercedes-Benz,2538,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Nissan,36,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Opel,50,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Övriga,13,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Peugeot,89,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Renault,413,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,SEAT,46,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Skoda,2115,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,SsangYong,37,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Toyota,116,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Volkswagen,4790,sweden 2025 diesel.xlsx
+SE,2025,Personbil,diesel,Diesel,Volvo,6,sweden 2025 diesel.xlsx
+SE,2025,Personbil,bev,EL,Abarth,10,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Alfa Romeo,32,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Audi,5440,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,BMW,6009,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,BYD,240,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Cadillac,6,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Citroen,182,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,CUPRA,2303,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Fiat,61,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Ford,1193,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Geely,49,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,GWM,22,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Honda,26,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Hongqi,32,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Hyundai,911,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,JAC,7,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Jaguar,7,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Jeep,20,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Kia,10242,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,LEAPMOTOR,18,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Lexus,141,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Lotus,39,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Lynk & Co,277,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Maserati,2,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Mazda,267,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Mercedes-Benz,5564,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,MG,1110,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,MINI,1433,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,NIO,156,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Nissan,843,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Opel,211,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Övriga,8,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Peugeot,378,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Polestar,7601,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Porsche,1106,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Renault,2465,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Seres,9,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Skoda,5237,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,smart,69,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,SsangYong,6,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Subaru,135,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Suzuki,40,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Tesla,7254,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Toyota,775,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Volkswagen,17153,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Volvo,18402,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Xpeng,951,sweden 2025 el.xlsx
+SE,2025,Personbil,bev,EL,Zeekr,1274,sweden 2025 el.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Dacia,105,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Ford,49,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Honda,690,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Hyundai,338,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Kia,115,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Lexus,1471,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Mazda,132,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,MG,113,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Nissan,372,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Renault,368,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Subaru,1009,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Suzuki,251,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,hybrid,Elhybrid,Toyota,18035,sweden 2025 elhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Alfa Romeo,14,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Audi,2323,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Bentley,10,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,BMW,6587,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,BYD,572,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Citroen,3,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,CUPRA,1653,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,DFSK,16,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,DS,10,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Ferrari,44,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Ford,842,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,GWM,13,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Honda,172,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Hyundai,950,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Jaguar,10,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Jeep,7,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Kia,6201,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Lamborghini,32,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Land Rover,449,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,LEAPMOTOR,17,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Lexus,867,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Lynk & Co,1239,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Mazda,1205,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,McLaren,6,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Mercedes-Benz,7523,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,MG,264,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Mitsubishi,177,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Opel,6,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Peugeot,51,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Porsche,1036,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Renault,217,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Skoda,3162,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Suzuki,50,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Toyota,2858,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Volkswagen,6286,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,phev,Laddhybrid,Volvo,27916,sweden 2025 laddhybrid.xlsx
+SE,2025,Personbil,total,,Abarth,10,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Alfa Romeo,103,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Alpine,8,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Aston Martin,10,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Audi,14887,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Bentley,13,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,BMW,15001,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,BYD,812,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Cadillac,6,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Chevrolet,116,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Citroen,1358,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,CUPRA,7034,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Dacia,2996,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,DFSK,29,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Dodge,1,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,DS,55,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Ferrari,99,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Fiat,2707,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Ford,4077,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Geely,66,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,GWM,35,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Honda,898,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Hongqi,32,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Hyundai,3461,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,INEOS,65,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Iveco,18,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,JAC,7,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Jaguar,24,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Jeep,95,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Kia,19922,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Koenigsegg,2,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Lamborghini,47,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Land Rover,557,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,LEAPMOTOR,35,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Lexus,2479,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Lotus,46,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Lynk & Co,1516,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,MAN,42,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Maserati,10,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Mazda,2079,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,McLaren,13,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Mercedes-Benz,17372,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,MG,1591,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,MINI,1544,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Mitsubishi,363,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Morgan,11,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,NIO,156,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Nissan,3124,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Opel,2247,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Övriga,75,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Peugeot,9059,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Polestar,7601,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Porsche,2900,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Renault,4176,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,SEAT,1696,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Seres,9,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Skoda,16664,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,smart,69,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,SsangYong,43,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Subaru,3059,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Suzuki,1156,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Tesla,7254,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Toyota,22193,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Volkswagen,38679,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Volvo,48961,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Xpeng,951,sweden 2025 total .xlsx
+SE,2025,Personbil,total,,Zeekr,1274,sweden 2025 total .xlsx
+SE,2026,Personbil,petrol,Bensin,Alfa Romeo,36,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Aston Martin,2,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Audi,2779,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Bentley,5,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,BMW,1849,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Chevrolet,13,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Citroen,1187,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,CUPRA,2180,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Dacia,1505,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,DFSK,10,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Ferrari,45,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Fiat,231,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Ford,118,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Honda,1,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Hyundai,444,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,INEOS,10,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,JAC,1,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Jeep,34,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Kia,1393,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Koenigsegg,2,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Lamborghini,1,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Land Rover,51,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Lotus,10,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Maserati,4,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Mazda,531,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,McLaren,6,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Mercedes-Benz,705,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,MINI,131,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Mitsubishi,18,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Morgan,4,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Nissan,1086,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Opel,1039,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Övriga,43,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Peugeot,5664,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Porsche,515,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Renault,559,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,SEAT,851,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Skoda,4483,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Subaru,589,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Suzuki,599,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Toyota,50,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Volkswagen,9779,sweden 2026 bensin.xlsx
+SE,2026,Personbil,petrol,Bensin,Volvo,1703,sweden 2026 bensin.xlsx
+SE,2026,Personbil,diesel,Diesel,Audi,496,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,BMW,167,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Chevrolet,24,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Citroen,192,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,DS,41,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Fiat,3139,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Ford,1083,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,INEOS,12,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Iveco,23,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Land Rover,88,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,MAN,60,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Mazda,43,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Mercedes-Benz,1880,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Nissan,96,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Opel,114,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Övriga,4,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Peugeot,182,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Renault,421,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,SEAT,172,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Skoda,2076,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Toyota,233,sweden 2026 diesel.xlsx
+SE,2026,Personbil,diesel,Diesel,Volkswagen,2268,sweden 2026 diesel.xlsx
+SE,2026,Personbil,bev,EL,Alfa Romeo,20,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Alpine,10,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Audi,2988,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,BMW,6714,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,BYD,519,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Cadillac,12,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Citroen,313,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,CUPRA,1631,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,DS,6,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Fiat,27,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Ford,1166,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Geely,28,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Hongqi,12,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Hyundai,1039,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,JAC,3,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Jeep,32,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Kia,12191,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,LEAPMOTOR,263,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Lexus,468,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Lotus,21,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Lynk & Co,212,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Mazda,702,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Mercedes-Benz,5652,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,MG,905,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,MINI,721,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Nissan,428,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Omoda,1,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Opel,491,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Övriga,1,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Peugeot,594,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Polestar,5198,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Porsche,513,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Renault,2282,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Seres,2,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Skoda,3277,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Skywell,9,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,smart,200,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,SsangYong,15,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Subaru,876,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Suzuki,78,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Tesla,8237,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Toyota,3590,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Volkswagen,8906,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Volvo,18099,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Xpeng,952,sweden 2026 el.xlsx
+SE,2026,Personbil,bev,EL,Zeekr,1452,sweden 2026 el.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Dacia,534,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Ford,88,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Honda,559,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Hyundai,414,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Lexus,709,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Mazda,105,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,MG,58,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Nissan,388,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Renault,3,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Subaru,337,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Suzuki,94,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,hybrid,Elhybrid,Toyota,13099,sweden 2026 elhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Aston Martin,1,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Audi,4282,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Bentley,14,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,BMW,4149,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,BYD,1662,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Citroen,69,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,CUPRA,1464,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,DFSK,12,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,DS,2,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Ferrari,25,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Ford,552,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Geely,8,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Honda,76,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Hyundai,1022,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Kia,4056,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Lamborghini,40,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Land Rover,364,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,LEAPMOTOR,84,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Lexus,561,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Lynk & Co,1995,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Mazda,607,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,McLaren,2,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Mercedes-Benz,4884,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,MG,114,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Mitsubishi,257,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Omoda,3,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Opel,76,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Peugeot,217,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Porsche,448,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Renault,70,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,SEAT,17,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Skoda,2737,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Toyota,1091,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Volkswagen,4960,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,phev,Laddhybrid,Volvo,14749,sweden 2026 laddhybrid.xlsx
+SE,2026,Personbil,total,,Alfa Romeo,56,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Alpine,10,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Aston Martin,3,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Audi,10545,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Bentley,19,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,BMW,12879,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,BYD,2181,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Cadillac,12,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Chevrolet,37,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Citroen,1761,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,CUPRA,5275,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Dacia,2039,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,DFSK,22,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,DS,49,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Ferrari,70,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Fiat,3397,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Ford,3007,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Geely,77,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Honda,636,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Hongqi,12,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Hyundai,2919,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,INEOS,22,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Iveco,23,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,JAC,4,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Jeep,66,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Kia,17640,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Koenigsegg,2,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Lamborghini,41,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Land Rover,503,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,LEAPMOTOR,347,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Lexus,1738,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Lotus,31,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Lynk & Co,2207,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,MAN,60,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Maserati,4,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Mazda,1988,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,McLaren,8,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Mercedes-Benz,13121,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,MG,1077,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,MINI,852,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Mitsubishi,275,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Morgan,4,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Nissan,1998,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Omoda,4,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Opel,1720,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Övriga,52,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Peugeot,6657,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Polestar,5198,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Porsche,1476,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Renault,3335,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,SEAT,1040,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Seres,2,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Skoda,12573,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Skywell,9,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,smart,200,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,SsangYong,15,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Subaru,2549,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Suzuki,771,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Tesla,8237,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Toyota,18063,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Volkswagen,25913,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Volvo,34551,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Xpeng,952,sweden 2026 total .xlsx
+SE,2026,Personbil,total,,Zeekr,1452,sweden 2026 total .xlsx

@@ -1,0 +1,181 @@
+country,brand,parent_company,regs_2025,priority_rank,metric_order,metric,score
+SE,Volkswagen,Volkswagen Group,38679,1,1,Petrol/diesel dependence,39.39864008893715
+SE,Volvo,Volvo Cars,48961,2,1,Petrol/diesel dependence,5.398174056902433
+SE,Toyota,Toyota Motor,22193,3,1,Petrol/diesel dependence,2.3520930022980218
+SE,Audi,Volkswagen Group,14887,4,1,Petrol/diesel dependence,47.85383220259287
+SE,Skoda,Volkswagen Group,16664,5,1,Petrol/diesel dependence,49.597935669707155
+SE,Mercedes-Benz,Mercedes-Benz Group,17372,6,1,Petrol/diesel dependence,24.66612940363804
+SE,Peugeot,Stellantis,9059,7,1,Petrol/diesel dependence,95.26437796666298
+SE,BMW,BMW Group,15001,8,1,Petrol/diesel dependence,16.032264515698955
+SE,SEAT/CUPRA,Volkswagen Group,8730,9,1,Petrol/diesel dependence,54.684994272623136
+SE,Tesla,Tesla,7254,10,1,Petrol/diesel dependence,0.0
+SE,Fiat,Stellantis,2707,11,1,Petrol/diesel dependence,97.74658293313632
+SE,Opel,Stellantis,2247,12,1,Petrol/diesel dependence,90.34267912772586
+SE,Porsche,Volkswagen Group,2900,13,1,Petrol/diesel dependence,26.137931034482758
+SE,Citroen,Stellantis,1358,14,1,Petrol/diesel dependence,86.37702503681885
+SE,MINI,BMW Group,1544,15,1,Petrol/diesel dependence,7.189119170984457
+SE,Lexus,Toyota Motor,2479,16,1,Petrol/diesel dependence,0.0
+SE,Kia,Hyundai Motor Group,19922,17,1,Petrol/diesel dependence,16.885854833852022
+SE,Hyundai,Hyundai Motor Group,3461,17,1,Petrol/diesel dependence,36.463449869979776
+FI,Toyota,Toyota Motor,11371,1,1,Petrol/diesel dependence,78.34843021721925
+FI,Volkswagen,Volkswagen Group,7999,2,1,Petrol/diesel dependence,37.229653706713336
+FI,Skoda,Volkswagen Group,7087,3,1,Petrol/diesel dependence,44.01015944687456
+FI,Volvo,Volvo Cars,5854,4,1,Petrol/diesel dependence,5.2101127434233
+FI,Mercedes-Benz,Mercedes-Benz Group,3480,5,1,Petrol/diesel dependence,18.936781609195403
+FI,BMW,BMW Group,3519,6,1,Petrol/diesel dependence,5.427678317703894
+FI,Audi,Volkswagen Group,3050,7,1,Petrol/diesel dependence,18.885245901639344
+FI,Peugeot,Stellantis,806,8,1,Petrol/diesel dependence,58.436724565756826
+FI,Citroen,Stellantis,660,9,1,Petrol/diesel dependence,59.54545454545455
+FI,Opel,Stellantis,449,10,1,Petrol/diesel dependence,78.17371937639199
+FI,SEAT/CUPRA,Volkswagen Group,804,11,1,Petrol/diesel dependence,32.960199004975124
+FI,Tesla,Tesla,2618,12,1,Petrol/diesel dependence,0.0
+FI,Lexus,Toyota Motor,435,13,1,Petrol/diesel dependence,62.758620689655174
+FI,Porsche,Volkswagen Group,405,14,1,Petrol/diesel dependence,3.45679012345679
+FI,Smart,Mercedes-Benz Group,471,15,1,Petrol/diesel dependence,0.0
+FI,Mini,BMW Group,302,16,1,Petrol/diesel dependence,3.3112582781456954
+FI,Hyundai,Hyundai Motor Group,2138,17,1,Petrol/diesel dependence,50.9354536950421
+FI,Kia,Hyundai Motor Group,5536,17,1,Petrol/diesel dependence,51.35476878612717
+SE,Volkswagen,Volkswagen Group,38679,1,2,Share loss since 2022,28.9396998720046
+SE,Volvo,Volvo Cars,48961,2,2,Share loss since 2022,37.42670682306619
+SE,Toyota,Toyota Motor,22193,3,2,Share loss since 2022,49.407548986271024
+SE,Audi,Volkswagen Group,14887,4,2,Share loss since 2022,36.74525060105598
+SE,Skoda,Volkswagen Group,16664,5,2,Share loss since 2022,0.07655259077841148
+SE,Mercedes-Benz,Mercedes-Benz Group,17372,6,2,Share loss since 2022,33.70214365210693
+SE,Peugeot,Stellantis,9059,7,2,Share loss since 2022,27.699435134080773
+SE,BMW,BMW Group,15001,8,2,Share loss since 2022,54.425220567200995
+SE,SEAT/CUPRA,Volkswagen Group,8730,9,2,Share loss since 2022,0.0
+SE,Tesla,Tesla,7254,10,2,Share loss since 2022,66.66270009830464
+SE,Fiat,Stellantis,2707,11,2,Share loss since 2022,47.20120493483573
+SE,Opel,Stellantis,2247,12,2,Share loss since 2022,63.201805269072544
+SE,Porsche,Volkswagen Group,2900,13,2,Share loss since 2022,35.333187730730266
+SE,Citroen,Stellantis,1358,14,2,Share loss since 2022,100.0
+SE,MINI,BMW Group,1544,15,2,Share loss since 2022,92.68625969584396
+SE,Lexus,Toyota Motor,2479,16,2,Share loss since 2022,0.0
+SE,Kia,Hyundai Motor Group,19922,17,2,Share loss since 2022,79.56452220288351
+SE,Hyundai,Hyundai Motor Group,3461,17,2,Share loss since 2022,87.76627377879902
+FI,Toyota,Toyota Motor,11371,1,2,Share loss since 2022,60.656025131091326
+FI,Volkswagen,Volkswagen Group,7999,2,2,Share loss since 2022,22.35942523278589
+FI,Skoda,Volkswagen Group,7087,3,2,Share loss since 2022,30.76819925328371
+FI,Volvo,Volvo Cars,5854,4,2,Share loss since 2022,50.777775454169905
+FI,Mercedes-Benz,Mercedes-Benz Group,3480,5,2,Share loss since 2022,72.62006034474462
+FI,BMW,BMW Group,3519,6,2,Share loss since 2022,68.28339304267611
+FI,Audi,Volkswagen Group,3050,7,2,Share loss since 2022,23.125551329398377
+FI,Peugeot,Stellantis,806,8,2,Share loss since 2022,100.0
+FI,Citroen,Stellantis,660,9,2,Share loss since 2022,100.0
+FI,Opel,Stellantis,449,10,2,Share loss since 2022,100.0
+FI,SEAT/CUPRA,Volkswagen Group,804,11,2,Share loss since 2022,40.70386736624862
+FI,Tesla,Tesla,2618,12,2,Share loss since 2022,0.0
+FI,Lexus,Toyota Motor,435,13,2,Share loss since 2022,0.0
+FI,Porsche,Volkswagen Group,405,14,2,Share loss since 2022,30.450072407005415
+FI,Smart,Mercedes-Benz Group,471,15,2,Share loss since 2022,0.0
+FI,Mini,BMW Group,302,16,2,Share loss since 2022,0.0
+FI,Hyundai,Hyundai Motor Group,2138,17,2,Share loss since 2022,34.021176935535365
+FI,Kia,Hyundai Motor Group,5536,17,2,Share loss since 2022,58.85911701493002
+SE,Volkswagen,Volkswagen Group,38679,1,3,Market score,34.169169980470876
+SE,Volvo,Volvo Cars,48961,2,3,Market score,21.412440439984312
+SE,Toyota,Toyota Motor,22193,3,3,Market score,25.879820994284522
+SE,Audi,Volkswagen Group,14887,4,3,Market score,42.29954140182443
+SE,Skoda,Volkswagen Group,16664,5,3,Market score,24.837244130242784
+SE,Mercedes-Benz,Mercedes-Benz Group,17372,6,3,Market score,29.184136527872486
+SE,Peugeot,Stellantis,9059,7,3,Market score,61.481906550371875
+SE,BMW,BMW Group,15001,8,3,Market score,35.228742541449975
+SE,SEAT/CUPRA,Volkswagen Group,8730,9,3,Market score,27.342497136311568
+SE,Tesla,Tesla,7254,10,3,Market score,33.33135004915232
+SE,Fiat,Stellantis,2707,11,3,Market score,72.47389393398603
+SE,Opel,Stellantis,2247,12,3,Market score,76.7722421983992
+SE,Porsche,Volkswagen Group,2900,13,3,Market score,30.73555938260651
+SE,Citroen,Stellantis,1358,14,3,Market score,93.18851251840942
+SE,MINI,BMW Group,1544,15,3,Market score,49.93768943341421
+SE,Lexus,Toyota Motor,2479,16,3,Market score,0.0
+SE,Kia,Hyundai Motor Group,19922,17,3,Market score,48.225188518367766
+SE,Hyundai,Hyundai Motor Group,3461,17,3,Market score,62.11486182438939
+FI,Toyota,Toyota Motor,11371,1,3,Market score,69.50222767415528
+FI,Volkswagen,Volkswagen Group,7999,2,3,Market score,29.794539469749612
+FI,Skoda,Volkswagen Group,7087,3,3,Market score,37.38917935007913
+FI,Volvo,Volvo Cars,5854,4,3,Market score,27.993944098796604
+FI,Mercedes-Benz,Mercedes-Benz Group,3480,5,3,Market score,45.77842097697001
+FI,BMW,BMW Group,3519,6,3,Market score,36.85553568019
+FI,Audi,Volkswagen Group,3050,7,3,Market score,21.00539861551886
+FI,Peugeot,Stellantis,806,8,3,Market score,79.21836228287842
+FI,Citroen,Stellantis,660,9,3,Market score,79.77272727272728
+FI,Opel,Stellantis,449,10,3,Market score,89.086859688196
+FI,SEAT/CUPRA,Volkswagen Group,804,11,3,Market score,36.83203318561188
+FI,Tesla,Tesla,2618,12,3,Market score,0.0
+FI,Lexus,Toyota Motor,435,13,3,Market score,31.379310344827587
+FI,Porsche,Volkswagen Group,405,14,3,Market score,16.953431265231103
+FI,Smart,Mercedes-Benz Group,471,15,3,Market score,0.0
+FI,Mini,BMW Group,302,16,3,Market score,1.6556291390728477
+FI,Hyundai,Hyundai Motor Group,2138,17,3,Market score,42.47831531528873
+FI,Kia,Hyundai Motor Group,5536,17,3,Market score,55.106942900528594
+SE,Volkswagen,Volkswagen Group,38679,1,4,Manufacturer weakness,45.0
+SE,Volvo,Volvo Cars,48961,2,4,Manufacturer weakness,38.75
+SE,Toyota,Toyota Motor,22193,3,4,Manufacturer weakness,33.75
+SE,Audi,Volkswagen Group,14887,4,4,Manufacturer weakness,45.0
+SE,Skoda,Volkswagen Group,16664,5,4,Manufacturer weakness,45.0
+SE,Mercedes-Benz,Mercedes-Benz Group,17372,6,4,Manufacturer weakness,36.25
+SE,Peugeot,Stellantis,9059,7,4,Manufacturer weakness,60.0
+SE,BMW,BMW Group,15001,8,4,Manufacturer weakness,30.0
+SE,SEAT/CUPRA,Volkswagen Group,8730,9,4,Manufacturer weakness,45.0
+SE,Tesla,Tesla,7254,10,4,Manufacturer weakness,17.5
+SE,Fiat,Stellantis,2707,11,4,Manufacturer weakness,60.0
+SE,Opel,Stellantis,2247,12,4,Manufacturer weakness,60.0
+SE,Porsche,Volkswagen Group,2900,13,4,Manufacturer weakness,45.0
+SE,Citroen,Stellantis,1358,14,4,Manufacturer weakness,60.0
+SE,MINI,BMW Group,1544,15,4,Manufacturer weakness,30.0
+SE,Lexus,Toyota Motor,2479,16,4,Manufacturer weakness,33.75
+SE,Kia,Hyundai Motor Group,19922,17,4,Manufacturer weakness,
+SE,Hyundai,Hyundai Motor Group,3461,17,4,Manufacturer weakness,
+FI,Toyota,Toyota Motor,11371,1,4,Manufacturer weakness,33.75
+FI,Volkswagen,Volkswagen Group,7999,2,4,Manufacturer weakness,45.0
+FI,Skoda,Volkswagen Group,7087,3,4,Manufacturer weakness,45.0
+FI,Volvo,Volvo Cars,5854,4,4,Manufacturer weakness,38.75
+FI,Mercedes-Benz,Mercedes-Benz Group,3480,5,4,Manufacturer weakness,36.25
+FI,BMW,BMW Group,3519,6,4,Manufacturer weakness,30.0
+FI,Audi,Volkswagen Group,3050,7,4,Manufacturer weakness,45.0
+FI,Peugeot,Stellantis,806,8,4,Manufacturer weakness,60.0
+FI,Citroen,Stellantis,660,9,4,Manufacturer weakness,60.0
+FI,Opel,Stellantis,449,10,4,Manufacturer weakness,60.0
+FI,SEAT/CUPRA,Volkswagen Group,804,11,4,Manufacturer weakness,45.0
+FI,Tesla,Tesla,2618,12,4,Manufacturer weakness,17.5
+FI,Lexus,Toyota Motor,435,13,4,Manufacturer weakness,33.75
+FI,Porsche,Volkswagen Group,405,14,4,Manufacturer weakness,45.0
+FI,Smart,Mercedes-Benz Group,471,15,4,Manufacturer weakness,36.25
+FI,Mini,BMW Group,302,16,4,Manufacturer weakness,30.0
+FI,Hyundai,Hyundai Motor Group,2138,17,4,Manufacturer weakness,
+FI,Kia,Hyundai Motor Group,5536,17,4,Manufacturer weakness,
+SE,Volkswagen,Volkswagen Group,38679,1,5,Risk score,39.58458499023544
+SE,Volvo,Volvo Cars,48961,2,5,Risk score,30.081220219992154
+SE,Toyota,Toyota Motor,22193,3,5,Risk score,29.81491049714226
+SE,Audi,Volkswagen Group,14887,4,5,Risk score,43.649770700912214
+SE,Skoda,Volkswagen Group,16664,5,5,Risk score,34.91862206512139
+SE,Mercedes-Benz,Mercedes-Benz Group,17372,6,5,Risk score,32.71706826393624
+SE,Peugeot,Stellantis,9059,7,5,Risk score,60.74095327518594
+SE,BMW,BMW Group,15001,8,5,Risk score,32.61437127072499
+SE,SEAT/CUPRA,Volkswagen Group,8730,9,5,Risk score,36.17124856815578
+SE,Tesla,Tesla,7254,10,5,Risk score,25.41567502457616
+SE,Fiat,Stellantis,2707,11,5,Risk score,66.23694696699302
+SE,Opel,Stellantis,2247,12,5,Risk score,68.3861210991996
+SE,Porsche,Volkswagen Group,2900,13,5,Risk score,37.867779691303255
+SE,Citroen,Stellantis,1358,14,5,Risk score,76.59425625920471
+SE,MINI,BMW Group,1544,15,5,Risk score,39.9688447167071
+SE,Lexus,Toyota Motor,2479,16,5,Risk score,16.875
+SE,Kia,Hyundai Motor Group,19922,17,5,Risk score,
+SE,Hyundai,Hyundai Motor Group,3461,17,5,Risk score,
+FI,Toyota,Toyota Motor,11371,1,5,Risk score,51.62611383707764
+FI,Volkswagen,Volkswagen Group,7999,2,5,Risk score,37.397269734874804
+FI,Skoda,Volkswagen Group,7087,3,5,Risk score,41.194589675039566
+FI,Volvo,Volvo Cars,5854,4,5,Risk score,33.3719720493983
+FI,Mercedes-Benz,Mercedes-Benz Group,3480,5,5,Risk score,41.014210488485006
+FI,BMW,BMW Group,3519,6,5,Risk score,33.427767840095
+FI,Audi,Volkswagen Group,3050,7,5,Risk score,33.00269930775943
+FI,Peugeot,Stellantis,806,8,5,Risk score,69.60918114143921
+FI,Citroen,Stellantis,660,9,5,Risk score,69.88636363636364
+FI,Opel,Stellantis,449,10,5,Risk score,74.543429844098
+FI,SEAT/CUPRA,Volkswagen Group,804,11,5,Risk score,40.91601659280594
+FI,Tesla,Tesla,2618,12,5,Risk score,8.75
+FI,Lexus,Toyota Motor,435,13,5,Risk score,32.564655172413794
+FI,Porsche,Volkswagen Group,405,14,5,Risk score,30.97671563261555
+FI,Smart,Mercedes-Benz Group,471,15,5,Risk score,18.125
+FI,Mini,BMW Group,302,16,5,Risk score,15.827814569536423
+FI,Hyundai,Hyundai Motor Group,2138,17,5,Risk score,
+FI,Kia,Hyundai Motor Group,5536,17,5,Risk score,

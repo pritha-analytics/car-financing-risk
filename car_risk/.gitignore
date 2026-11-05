@@ -1,0 +1,10 @@
+target/
+logs/
+*.duckdb
+.user.yml
+profiles.yml
+sweden_source/
+finland_source/
+*.xlsx
+*.pdf
+dbt_internal_packages/

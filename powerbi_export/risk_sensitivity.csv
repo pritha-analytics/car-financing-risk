@@ -1,0 +1,11 @@
+country,scenario_no,scenario,top5_priority,top5_risk_per_car
+FI,1,base 50/50,"Toyota, Volkswagen, Skoda, Volvo, Mercedes-Benz","Opel, Citroen, Peugeot, Toyota, Skoda"
+SE,1,base 50/50,"Volkswagen, Volvo, Toyota, Audi, Skoda","Citroen, Opel, Fiat, Peugeot, Audi"
+FI,2,market-heavy 70/30,"Toyota, Skoda, Volkswagen, Volvo, Mercedes-Benz","Opel, Citroen, Peugeot, Toyota, Mercedes-Benz"
+SE,2,market-heavy 70/30,"Volkswagen, Volvo, Audi, Toyota, Peugeot","Citroen, Opel, Fiat, Peugeot, MINI"
+FI,3,maker-heavy 30/70,"Toyota, Volkswagen, Skoda, Volvo, Mercedes-Benz","Opel, Citroen, Peugeot, Toyota, Skoda"
+SE,3,maker-heavy 30/70,"Volvo, Volkswagen, Toyota, Audi, Skoda","Citroen, Opel, Fiat, Peugeot, Audi"
+FI,4,market = fossil only,"Toyota, Volkswagen, Skoda, Volvo, Audi","Opel, Citroen, Peugeot, Toyota, Lexus"
+SE,4,market = fossil only,"Volkswagen, Volvo, Skoda, Peugeot, Audi","Fiat, Peugeot, Opel, Citroen, SEAT/CUPRA"
+FI,5,market = share loss only,"Toyota, Volkswagen, Skoda, Volvo, Mercedes-Benz","Peugeot, Citroen, Opel, Mercedes-Benz, BMW"
+SE,5,market = share loss only,"Volvo, Volkswagen, Toyota, BMW, Audi","Citroen, Opel, MINI, Fiat, Peugeot"
